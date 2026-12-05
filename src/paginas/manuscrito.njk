@@ -1,0 +1,25 @@
+---
+clave: manuscrito
+seccion: publicaciones
+eleventyComputed:
+  migas:
+    url: publicaciones
+    texto: "{{ textos[idioma.code].manuscrito.migas }}"
+---
+{%- set lang = idioma.code %}
+{%- set T = textos[lang] %}
+<section class="bloque bloque-ajustado">
+  <div class="marco con-lateral">
+    <div class="prosa prosa-larga">
+      {%- for s in T.manuscrito.secciones %}<h2>{{ s.titulo }}</h2><p>{{ s.texto }}</p>{% endfor %}
+      <p class="aviso-bloque">{{ T.manuscrito.aviso }}</p>
+      <p><a class="boton boton-sec" href="{{ T.rutas.contacto }}">{{ T.manuscrito.cta }}</a></p>
+    </div>
+    <aside class="lateral">
+      <dl>
+        {%- for f in T.manuscrito.ficha %}<dt>{{ f.dt }}</dt><dd>{{ f.dd }}</dd>{% endfor %}
+        <dt>{{ T.manuscrito.linea }}</dt><dd><a href="{{ T.rutas.investigacion }}#migracion">{{ T.manuscrito.linea_nombre }}</a></dd>
+      </dl>
+    </aside>
+  </div>
+</section>

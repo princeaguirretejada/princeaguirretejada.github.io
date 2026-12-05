@@ -1,0 +1,103 @@
+# Actividades: ponencias, conferencias, seminarios, talleres, entrevistas y publicaciones.
+# Las de fecha futura aparecen como «Próximas»; las demás pasan solas al archivo.
+#
+# Plantilla (copia, quita los # y completa):
+# - fecha: 2027-03-18
+#   tipo: Ponencia            # Ponencia | Conferencia magistral | Seminario | Taller | Entrevista | Publicación | Clase abierta
+#   titulo: Título de tu intervención
+#   evento: Nombre del congreso o espacio
+#   lugar: Ciudad, país (o «En línea»)
+#   descripcion: Una o dos frases sobre qué presentaste y para quién.
+#   enlace: https://...       # programa, grabación o diapositivas (opcional)
+#   enlace_texto: Ver programa
+
+- fecha: 2026-11-13
+  tipo: Conferencia magistral
+  titulo: La experiencia educativa de estudiantes venezolanos en escuelas públicas de Arequipa
+  titulo_en: The school experience of Venezuelan students in public schools in Arequipa
+  titulo_it: L'esperienza scolastica degli studenti venezuelani nelle scuole pubbliche di Arequipa
+  titulo_pt: A experiência escolar de estudantes venezuelanos em escolas públicas de Arequipa
+  tipo_pt: Conferência magistral
+  tipo_en: Keynote lecture
+  tipo_it: Conferenza plenaria
+  evento: V Congreso Latinoamericano y Caribeño en Línea de Ciencias Sociales y Humanidades
+  lugar: En línea
+  descripcion: Conferencia sobre xenofobia, reconocimiento y agencia juvenil en la vida escolar de estudiantes en movilidad humana.
+  descripcion_en: Keynote on xenophobia, recognition and youth agency in the school lives of students in human mobility.
+  descripcion_it: Conferenza su xenofobia, riconoscimento e agency giovanile nella vita scolastica di studenti in mobilità umana.
+  descripcion_pt: Conferência sobre xenofobia, reconhecimento e agência juvenil na vida escolar de estudantes em mobilidade humana.
+  lugar_pt: On-line
+  lugar_en: Online
+  lugar_it: Online
+
+- fecha: 2026-04-29
+  tipo: Publicación
+  titulo: Políticas educativas e infancia migrante en Sudamérica
+  titulo_en: Education policies and migrant children in South America
+  titulo_it: Politiche educative e infanzia migrante in Sud America
+  titulo_pt: Políticas educacionais e infância migrante na América do Sul
+  tipo_pt: Publicação
+  lugar_pt: On-line
+  tipo_en: Publication
+  tipo_it: Pubblicazione
+  lugar_en: Online
+  lugar_it: Online
+  evento: Revista Latinoamericana de Ciencias Sociales, Niñez y Juventud, 24(2)
+  lugar: En línea
+  descripcion: Revisión sistemática sobre la inclusión educativa de la infancia migrante en seis países sudamericanos, en coautoría con Amalia Angulo-Zevallos.
+  descripcion_en: Systematic review on the educational inclusion of migrant children in six South American countries, co-authored with Amalia Angulo-Zevallos.
+  descripcion_it: Revisione sistematica sull'inclusione educativa dell'infanzia migrante in sei paesi sudamericani, in coautoria con Amalia Angulo-Zevallos.
+  descripcion_pt: Revisão sistemática sobre a inclusão educacional da infância migrante em seis países sul-americanos, em coautoria com Amalia Angulo-Zevallos.
+  enlace_texto_pt: Ler o artigo
+  enlace_texto_en: Read the article
+  enlace_texto_it: Leggi l'articolo
+  enlace: https://doi.org/10.11600/rlcsnj.24.2.6841
+  enlace_texto: Leer el artículo
+
+- fecha: 2025-12-15
+  tipo: Proyecto
+  titulo: Transformando aulas, transformando vidas
+  titulo_en: Transforming classrooms, transforming lives
+  titulo_it: Trasformare le aule, trasformare le vite
+  titulo_pt: Transformando salas de aula, transformando vidas
+  tipo_pt: Projeto
+  evento_pt: Mesa de Concertação para a Luta contra a Pobreza (MCLCP), Arequipa
+  lugar_pt: Arequipa, Peru
+  tipo_en: Project
+  tipo_it: Progetto
+  evento_en: Roundtable for the Fight against Poverty (MCLCP), Arequipa
+  evento_it: Tavolo di concertazione per la lotta contro la povertà (MCLCP), Arequipa
+  lugar_en: Arequipa, Peru
+  lugar_it: Arequipa, Perù
+  evento: Mesa de Concertación para la Lucha contra la Pobreza, Arequipa
+  lugar: Arequipa, Perú
+  descripcion: Proyecto de prevención de la violencia escolar en Jacobo Hunter, elaborado con estudiantes de Sociología de la UNSA.
+  descripcion_en: School violence prevention project in Jacobo Hunter, developed with sociology students from UNSA.
+  descripcion_it: Progetto di prevenzione della violenza scolastica a Jacobo Hunter, elaborato con studenti di sociologia dell'UNSA.
+  descripcion_pt: Projeto de prevenção da violência escolar em Jacobo Hunter, elaborado com estudantes de Sociologia da UNSA.
+  enlace_texto_pt: Ver ficha
+  enlace_texto_en: See summary
+  enlace_texto_it: Vedi la scheda
+  enlace: publicaciones#convivencia-hunter
+  enlace_texto: Ver ficha
+
+- fecha: 2021-10-21
+  tipo: Ponencia
+  titulo: El rol institucional de las mujeres en el desarrollo infantil temprano
+  titulo_en: The institutional role of women in early childhood development
+  titulo_it: Il ruolo istituzionale delle donne nello sviluppo della prima infanzia
+  titulo_pt: O papel institucional das mulheres no desenvolvimento da primeira infância
+  tipo_pt: Comunicação em congresso
+  tipo_en: Conference paper
+  tipo_it: Relazione a convegno
+  evento: XV Seminario de Economía y I Simposio Internacional, Politécnico Grancolombiano
+  lugar: Colombia
+  descripcion: Presentación en la mesa «Las políticas de género y la enseñanza de la equidad de género», a partir del estudio sobre actoras comunales en Cuna Más.
+  descripcion_en: Paper presented on the panel on gender policy and teaching gender equity, based on the study of community workers in Cuna Más.
+  descripcion_it: Relazione presentata nel panel sulle politiche di genere e l'insegnamento dell'equità di genere, a partire dallo studio sulle operatrici comunitarie di Cuna Más.
+  descripcion_pt: Comunicação apresentada na mesa sobre políticas de gênero e ensino da equidade de gênero, a partir do estudo sobre agentes comunitárias no Cuna Más.
+  enlace_texto_pt: Ver programa
+  enlace_texto_en: See programme
+  enlace_texto_it: Vedi il programma
+  enlace: https://revistas.poligran.edu.co/index.php/analisiseconomico/announcement
+  enlace_texto: Ver programa

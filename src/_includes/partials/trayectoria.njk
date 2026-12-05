@@ -1,0 +1,11 @@
+<ol class="trayecto">
+  {%- for t in T.trayectoria %}
+  <li class="tramo{% if t.horizonte %} tramo-horizonte{% endif %}">
+    <span class="tramo-nodo" aria-hidden="true"></span>
+    <p class="tramo-cuando">{{ t.cuando }}</p>
+    <p class="tramo-etapa">{{ t.etapa }}</p>
+    <h3>{{ t.titulo }}</h3>
+    <p class="tramo-texto">{{ t.texto }}</p>
+  </li>
+  {%- endfor %}
+</ol>

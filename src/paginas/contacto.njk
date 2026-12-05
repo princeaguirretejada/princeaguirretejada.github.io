@@ -1,0 +1,24 @@
+---
+clave: contacto
+---
+{%- set lang = idioma.code %}
+{%- set T = textos[lang] %}
+<section class="bloque bloque-ajustado">
+  <div class="marco contacto">
+    <div>
+      <h2 class="h-media">{{ T.contacto.puntos_titulo }}</h2>
+      <ul class="temas-contacto">
+        {%- for p in T.contacto.puntos %}<li><h3>{{ p.titulo }}</h3><p>{{ p.texto }}</p></li>{% endfor %}
+      </ul>
+    </div>
+    <aside class="tarjeta-contacto">
+      <h2>{{ T.contacto.tarjeta_titulo }}</h2>
+      <a class="correo" href="mailto:{{ site.correo }}">{{ site.correo }}</a>
+      <p>{{ T.contacto.tarjeta_texto }}</p>
+      <p><a class="boton boton-claro" href="mailto:{{ site.correo }}?subject={{ T.banda.asunto | urlencode }}">{{ T.contacto.tarjeta_cta }}</a></p>
+      <ul class="perfiles-claros">
+        {%- for p in site.perfiles %}<li><a href="{{ p.url }}" rel="me">{{ p.nombre }}</a></li>{% endfor %}
+      </ul>
+    </aside>
+  </div>
+</section>

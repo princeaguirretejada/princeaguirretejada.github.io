@@ -1,0 +1,18 @@
+---
+permalink: /sitemap.xml
+eleventyExcludeFromCollections: true
+---
+<?xml version="1.0" encoding="utf-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+{%- for p in collections.all %}{% if not p.data.noindex and p.url and not p.data.borrador and p.url.endsWith('/') %}
+  <url>
+    <loc>{{ p.url | absoluta }}</loc>
+    <lastmod>{{ (p.data.actualizado or site.actualizado) | iso }}</lastmod>
+    {%- if p.data.clave %}{% for i in idiomas %}
+    <xhtml:link rel="alternate" hreflang="{{ i.hreflang }}" href="{{ textos[i.code].rutas[p.data.clave] | absoluta }}"/>
+    {%- endfor %}
+    <xhtml:link rel="alternate" hreflang="x-default" href="{{ textos.en.rutas[p.data.clave] | absoluta }}"/>
+    {%- endif %}
+  </url>
+{%- endif %}{% endfor %}
+</urlset>

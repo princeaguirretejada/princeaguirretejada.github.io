@@ -1,0 +1,29 @@
+---
+clave: escritos
+---
+{%- set lang = idioma.code %}
+{%- set T = textos[lang] %}
+<section class="bloque bloque-ajustado">
+  <div class="marco marco-lectura">
+    {%- if T.escritos.nota_idioma %}<p class="aviso-bloque">{{ T.escritos.nota_idioma }}</p>{% endif %}
+    {%- set anioActual = "" %}
+    {%- for e in collections.escritos %}
+      {%- set a = e.date | anio %}
+      {%- if a != anioActual %}
+        {%- if anioActual != "" %}</ul>{% endif %}
+        <h2 class="anio-separador">{{ a }}</h2>
+        <ul class="entradas entradas-archivo">
+        {%- set anioActual = a %}
+      {%- endif %}
+      <li class="entrada">
+        <p class="entrada-meta"><time datetime="{{ e.date | iso }}">{{ e.date | fecha(T) }}</time><span>{{ e.data.categoria }}</span>{% if (e.data.idiomaTexto or "es") != lang %}<span class="marca-idioma">{{ T.ui.en_espanol }}</span>{% endif %}{% if e.data.borrador %}<span class="marca-borrador">{{ T.escritos.borrador }}</span>{% endif %}</p>
+        <h3 lang="{{ e.data.idiomaTexto or 'es' }}"><a href="{{ e.url }}">{{ e.data.title }}</a></h3>
+        <p lang="{{ e.data.idiomaTexto or 'es' }}">{{ e.data.description }}</p>
+      </li>
+    {%- else %}
+      <p class="vacio">{{ T.escritos.vacio }}</p>
+    {%- endfor %}
+    {%- if collections.escritos.length %}</ul>{% endif %}
+    <p class="nota"><a href="/feed.xml">RSS</a>. {{ T.escritos.nota_rss }}</p>
+  </div>
+</section>

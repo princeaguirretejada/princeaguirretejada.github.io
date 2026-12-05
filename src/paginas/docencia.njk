@@ -1,0 +1,39 @@
+---
+clave: docencia
+---
+{%- set lang = idioma.code %}
+{%- set T = textos[lang] %}
+<section class="bloque bloque-ajustado">
+  <div class="marco dos-col">
+    <h2>{{ T.docencia.enfoque_titulo }}</h2>
+    <ol class="pasos">
+      {%- for p in T.docencia.pasos %}<li><strong>{{ p.titulo }}</strong>{{ p.texto }}</li>{% endfor %}
+    </ol>
+  </div>
+</section>
+<section class="bloque bloque-piedra" id="recursos" aria-labelledby="recursos-t">
+  <div class="marco">
+    <div class="bloque-cabeza">
+      <h2 id="recursos-t">{{ T.docencia.cuaderno_titulo }}</h2>
+      <p class="bloque-nota">{{ T.docencia.cuaderno_nota }}</p>
+    </div>
+    <ul class="recursos">
+      {%- for r in collections.recursos %}
+      <li>
+        <p class="etiqueta">{{ r.data.area }}{% if lang != "es" %}<span class="marca-idioma">{{ T.ui.en_espanol }}</span>{% endif %}</p>
+        <h3 lang="es"><a href="{{ r.url }}">{{ r.data.title }}</a></h3>
+        <p lang="es">{{ r.data.description }}</p>
+      </li>
+      {%- endfor %}
+    </ul>
+  </div>
+</section>
+<section class="bloque">
+  <div class="marco dos-col">
+    <h2>{{ T.docencia.experiencia_titulo }}</h2>
+    <ul class="lista-trazo">
+      {%- for e in T.docencia.experiencia %}<li>{{ e }}</li>{% endfor %}
+    </ul>
+  </div>
+</section>
+{% include "partials/contacto-banda.njk" %}

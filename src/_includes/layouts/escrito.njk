@@ -1,0 +1,49 @@
+---
+layout: layouts/base.njk
+---
+{%- set lang = idiomaTexto or "es" %}
+{%- set T = textos[lang] %}
+<article class="escrito">
+  <header class="pagina-cabeza escrito-cabeza">
+    <div class="marco marco-lectura">
+      <p class="migas"><a href="{{ T.rutas.escritos }}">{{ T.escritos.title }}</a></p>
+      <p class="entrada-meta"><span>{{ categoria }}</span><time datetime="{{ page.date | iso }}">{{ page.date | fechaLarga(T) }}</time><span>{{ content | minutos }} {{ T.ui.minutos }}</span></p>
+      <h1>{{ title }}</h1>
+      {%- if description %}<p class="entradilla">{{ description }}</p>{% endif %}
+      <p class="escrito-autor"><img src="{{ site.retrato }}" alt="" width="48" height="52" loading="lazy"><span>{{ site.nombre_corto }}</span></p>
+    </div>
+  </header>
+  <div class="marco marco-lectura prosa prosa-larga">
+    {{ content | safe }}
+  </div>
+  <footer class="marco marco-lectura escrito-pie">
+    <div class="cita">
+      <p class="sub">{{ T.escritos.citar_titulo }}</p>
+      <p id="cita-escrito">Aguirre Tejada, P. L. ({{ page.date | anio }}, {{ page.date | diaMes }}). <em>{{ title }}</em>. {{ site.nombre_corto }}. {{ page.url | absoluta }}</p>
+      <button type="button" class="js-solo" data-copiar="cita-escrito" data-ok="{{ T.ui.ref_copiada }}" data-error="{{ T.ui.copiar_error }}">{{ T.ui.copiar_ref }}</button>
+      <span class="aviso" role="status" aria-live="polite"></span>
+    </div>
+    <p class="compartir">
+      <a href="https://www.linkedin.com/sharing/share-offsite/?url={{ page.url | absoluta | urlencode }}">{{ T.escritos.compartir }}</a>
+      <button type="button" class="js-solo enlace-boton" data-copiar-url data-ok="{{ T.ui.enlace_copiado }}" data-error="{{ T.ui.copiar_error }}">{{ T.ui.copiar_enlace }}</button>
+      <span class="aviso" role="status" aria-live="polite"></span>
+    </p>
+    <p><a class="enlace-ver" href="{{ T.rutas.escritos }}">{{ T.escritos.volver }}</a></p>
+  </footer>
+</article>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": {{ title | json | safe }},
+  "description": {{ description | json | safe }},
+  "datePublished": "{{ page.date | iso }}",
+  "dateModified": "{{ (actualizado or page.date) | iso }}",
+  "inLanguage": "{{ lang }}",
+  "mainEntityOfPage": "{{ page.url | absoluta }}",
+  "image": "{{ (image or site.imagen_social) | absoluta }}",
+  "author": { "@id": "{{ '/' | absoluta }}#persona", "@type": "Person", "name": {{ site.nombre_corto | json | safe }} },
+  "publisher": { "@id": "{{ '/' | absoluta }}#persona" }{% if keywords %},
+  "keywords": {{ keywords | join(", ") | json | safe }}{% endif %}
+}
+</script>

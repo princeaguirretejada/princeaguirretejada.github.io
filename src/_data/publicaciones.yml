@@ -1,0 +1,116 @@
+# Producción académica. Para añadir un trabajo, copia un bloque completo y edítalo.
+# tipo: articulo | tesis | informe | capitulo | libro | ponencia | manuscrito
+# destacado: true  → aparece en grande en la portada (usa solo uno).
+# acceso_abierto: enlace a una copia libre (Zenodo, repositorio), si existe.
+
+- id: infancia-migrante
+  tipo: articulo
+  destacado: true
+  anio: 2026
+  fecha: 2026-04-29
+  titulo: "Políticas educativas e infancia migrante: desafíos y oportunidades de inclusión en Sudamérica"
+  autores: Amalia Ruth Carmela Angulo-Zevallos y Prince Luis Aguirre-Tejada
+  revista: Revista Latinoamericana de Ciencias Sociales, Niñez y Juventud
+  volumen: "24"
+  numero: "2"
+  paginas: "1–31"
+  indexacion: Scopus
+  resumen: Revisión sistemática cualitativa (PRISMA 2020) de las políticas de inclusión educativa para la infancia migrante en Argentina, Chile, Colombia, Ecuador, Perú y Uruguay entre 2005 y 2024. A partir de 25 estudios, identifica avances desiguales en el acceso, discriminación estructural persistente y la necesidad de formación docente intercultural, y señala los marcos normativos y las redes comunitarias como facilitadores de la inclusión.
+  claves: [Infancia migrante, Políticas educativas, Discriminación, Inclusión, Revisión sistemática]
+  doi: https://doi.org/10.11600/rlcsnj.24.2.6841
+  enlace: https://revistaumanizales.cinde.org.co/rlcsnj/index.php/Revista-Latinoamericana/article/view/6841
+  enlace_texto: Página de la revista
+  licencia: CC BY-NC-SA 4.0
+  escrito: infancia-migrante-escuela-sudamerica
+  cita: "Angulo-Zevallos, A. R. C., & Aguirre-Tejada, P. L. (2026). Políticas educativas e infancia migrante: desafíos y oportunidades de inclusión en Sudamérica. Revista Latinoamericana de Ciencias Sociales, Niñez y Juventud, 24(2), 1–31. https://doi.org/10.11600/rlcsnj.24.2.6841"
+  titulo_en: "Education policies and migrant children: challenges and opportunities for inclusion in South America"
+  titulo_it: "Politiche educative e infanzia migrante: sfide e opportunità di inclusione in Sud America"
+  resumen_en: "Qualitative systematic review (PRISMA 2020) of inclusive education policies for migrant children in Argentina, Chile, Colombia, Ecuador, Peru and Uruguay between 2005 and 2024. Drawing on 25 studies, it identifies uneven progress in access, persistent structural discrimination and the need for intercultural teacher training, and points to legal frameworks and community networks as facilitators of inclusion."
+  resumen_it: "Revisione sistematica qualitativa (PRISMA 2020) delle politiche di inclusione educativa per l'infanzia migrante in Argentina, Cile, Colombia, Ecuador, Perù e Uruguay tra il 2005 e il 2024. A partire da 25 studi, individua progressi diseguali nell'accesso, una discriminazione strutturale persistente e la necessità di una formazione docente interculturale, e indica i quadri normativi e le reti comunitarie come fattori che favoriscono l'inclusione."
+  titulo_pt: "Políticas educacionais e infância migrante: desafios e oportunidades de inclusão na América do Sul"
+  resumen_pt: "Revisão sistemática qualitativa (PRISMA 2020) das políticas de inclusão educacional para a infância migrante na Argentina, no Chile, na Colômbia, no Equador, no Peru e no Uruguai entre 2005 e 2024. A partir de 25 estudos, identifica avanços desiguais no acesso, discriminação estrutural persistente e a necessidade de formação docente intercultural, e aponta os marcos normativos e as redes comunitárias como facilitadores da inclusão."
+
+- id: actoras-comunales
+  tipo: articulo
+  anio: 2021
+  titulo: "El rol institucional de las actoras comunales en el desarrollo infantil temprano en las niñas y niños de Perú: estudio de caso del Programa Nacional Cuna Más"
+  autores: Prince Luis Aguirre-Tejada
+  revista: Punto de Vista
+  volumen: "12"
+  numero: "19"
+  paginas: "19–42"
+  resumen: Estudio de caso cualitativo sobre la formación y la participación de las actoras comunales del Programa Nacional Cuna Más en Rioja, San Martín. Analiza cómo las condiciones institucionales del trabajo de cuidado comunitario median el desarrollo infantil temprano.
+  claves: [Primera infancia, Cuidado comunitario, Estudio de caso]
+  doi: https://doi.org/10.15765/pdv.v12i19.3146
+  enlace: https://dialnet.unirioja.es/descarga/articulo/9020151.pdf
+  enlace_texto: Texto completo (PDF)
+  acceso_abierto: https://doi.org/10.5281/zenodo.21514432
+  cita: "Aguirre-Tejada, P. L. (2021). El rol institucional de las actoras comunales en el desarrollo infantil temprano en las niñas y niños de Perú: estudio de caso del Programa Nacional Cuna Más. Punto de Vista, 12(19), 19–42. https://doi.org/10.15765/pdv.v12i19.3146"
+  titulo_en: "The institutional role of community workers in early childhood development in Peru: a case study of the National Programme Cuna Más"
+  titulo_it: "Il ruolo istituzionale delle operatrici comunitarie nello sviluppo della prima infanzia in Perù: studio di caso del Programma Nazionale Cuna Más"
+  resumen_en: "Qualitative case study of the training and participation of community workers in Peru's National Programme Cuna Más in Rioja, San Martín. It analyses how the institutional conditions of community care work mediate early childhood development."
+  resumen_it: "Studio di caso qualitativo sulla formazione e la partecipazione delle operatrici comunitarie del Programma Nazionale Cuna Más a Rioja, San Martín. Analizza come le condizioni istituzionali del lavoro di cura comunitario medino lo sviluppo della prima infanzia."
+  titulo_pt: "O papel institucional das agentes comunitárias no desenvolvimento da primeira infância no Peru: estudo de caso do Programa Nacional Cuna Más"
+  resumen_pt: "Estudo de caso qualitativo sobre a formação e a participação das agentes comunitárias do Programa Nacional Cuna Más em Rioja, San Martín. Analisa como as condições institucionais do trabalho de cuidado comunitário medeiam o desenvolvimento na primeira infância."
+
+- id: tesis-cuna-mas
+  tipo: tesis
+  anio: 2022
+  titulo: "Influencia de la dinámica de formación de los recursos humanos del Programa Nacional Cuna Más en la aplicación de la estrategia del componente de Desarrollo y Aprendizaje Infantil, en las niñas y niños usuarios en la modalidad Servicio de Cuidado Diurno"
+  autores: Prince Luis Aguirre Tejada
+  revista: Tesis de maestría en Gerencia Social, Pontificia Universidad Católica del Perú (doble titulación con la Universidad EAFIT)
+  revista_en: Master's thesis in Social Management, Pontificia Universidad Católica del Perú (double degree with Universidad EAFIT)
+  revista_pt: Dissertação de mestrado em Gerência Social, Pontificia Universidad Católica del Perú (dupla titulação com a Universidad EAFIT)
+  revista_it: Tesi di master in Gestione Sociale, Pontificia Universidad Católica del Perú (doppio titolo con l'Universidad EAFIT)
+  resumen: Estudio de caso en el distrito de Elías Soplín Vargas (Rioja) que combina entrevistas, encuestas, revisión documental y observación. Muestra que la formación del personal cumple la normativa del programa, pero carece de enfoque estratégico, pertinencia local y gestión de la calidad, y que la participación de familias y comunidad es limitada.
+  claves: [Primera infancia, Formación de recursos humanos, Gestión social]
+  doi: https://doi.org/10.5281/zenodo.21514653
+  enlace: https://repository.eafit.edu.co/handle/10784/31625
+  enlace_texto: Repositorio EAFIT
+  licencia: CC BY 4.0
+  cita: "Aguirre Tejada, P. L. (2022). Influencia de la dinámica de formación de los recursos humanos del Programa Nacional Cuna Más en la aplicación de la estrategia del componente de Desarrollo y Aprendizaje Infantil, en las niñas y niños usuarios en la modalidad Servicio de Cuidado Diurno [Tesis de maestría, Pontificia Universidad Católica del Perú]. https://doi.org/10.5281/zenodo.21514653"
+  titulo_en: "The influence of human resources training dynamics in the National Programme Cuna Más on the child development and learning strategy in day-care services"
+  titulo_it: "L'influenza delle dinamiche di formazione del personale del Programma Nazionale Cuna Más sulla strategia di sviluppo e apprendimento infantile nei servizi di cura diurna"
+  resumen_en: "Case study in the district of Elías Soplín Vargas (Rioja) combining interviews, surveys, document review and observation. It shows that staff training complies with programme rules but lacks strategic focus, local relevance and quality management, and that family and community participation is limited."
+  resumen_it: "Studio di caso nel distretto di Elías Soplín Vargas (Rioja) che combina interviste, questionari, analisi documentale e osservazione. Mostra che la formazione del personale rispetta le norme del programma ma manca di orientamento strategico, pertinenza locale e gestione della qualità, e che la partecipazione di famiglie e comunità è limitata."
+  titulo_pt: "A influência da dinâmica de formação dos recursos humanos do Programa Nacional Cuna Más na estratégia de desenvolvimento e aprendizagem infantil nos serviços de cuidado diurno"
+  resumen_pt: "Estudo de caso no distrito de Elías Soplín Vargas (Rioja) que combina entrevistas, questionários, revisão documental e observação. Mostra que a formação do pessoal cumpre as normas do programa, mas carece de foco estratégico, pertinência local e gestão da qualidade, e que a participação das famílias e da comunidade é limitada."
+
+- id: convivencia-hunter
+  tipo: informe
+  anio: 2025
+  titulo: "Transformando aulas, transformando vidas: prevención de la violencia escolar en adolescentes del distrito de Hunter"
+  autores: Mesa de Concertación para la Lucha contra la Pobreza, Arequipa. Promotor regional, Prince Luis Aguirre Tejada, con el equipo de la Escuela Profesional de Sociología de la UNSA
+  revista: Proyecto de intervención N.° 001-2025, MCLCP Arequipa
+  revista_en: Intervention project No. 001-2025, MCLCP Arequipa
+  revista_pt: Projeto de intervenção n.º 001-2025, MCLCP Arequipa
+  revista_it: Progetto di intervento n. 001-2025, MCLCP Arequipa
+  resumen: Proyecto basado en un diagnóstico en una institución educativa de Jacobo Hunter (Arequipa) para reducir la violencia escolar entre estudiantes de 12 a 17 años, fortalecer habilidades socioemocionales, promover el uso seguro de redes sociales y mejorar la articulación entre escuela, familia y servicios.
+  claves: [Convivencia escolar, Violencia escolar, Adolescencia]
+  enlace: https://intranet.mesadeconcertacion.org.pe/storage/documentos/2026-02-04/proyecto-convivencia-escolar-hunter-mclcp-2025-aqp.pdf
+  enlace_texto: Documento (PDF)
+  titulo_en: "Transforming classrooms, transforming lives: preventing school violence among adolescents in the district of Hunter"
+  titulo_it: "Trasformare le aule, trasformare le vite: prevenzione della violenza scolastica tra gli adolescenti del distretto di Hunter"
+  resumen_en: "Project based on a diagnosis in a school in Jacobo Hunter (Arequipa) to reduce school violence among students aged 12 to 17, strengthen socio-emotional skills, promote safe use of social media and improve coordination between school, families and services."
+  resumen_it: "Progetto basato su una diagnosi in una scuola di Jacobo Hunter (Arequipa) per ridurre la violenza scolastica tra studenti dai 12 ai 17 anni, rafforzare le competenze socio-emotive, promuovere un uso sicuro dei social network e migliorare il coordinamento tra scuola, famiglie e servizi."
+  titulo_pt: "Transformando salas de aula, transformando vidas: prevenção da violência escolar entre adolescentes do distrito de Hunter"
+  resumen_pt: "Projeto baseado em um diagnóstico em uma escola de Jacobo Hunter (Arequipa) para reduzir a violência escolar entre estudantes de 12 a 17 anos, fortalecer habilidades socioemocionais, promover o uso seguro das redes sociais e melhorar a articulação entre escola, família e serviços."
+
+- id: agencia-juvenil
+  tipo: manuscrito
+  anio: ""
+  titulo: "Entre la xenofobia y el reconocimiento: agencia juvenil en las experiencias escolares de jóvenes venezolanos en Arequipa"
+  autores: Prince Aguirre-Tejada
+  revista: Manuscrito en preparación
+  revista_en: Manuscript in preparation
+  revista_pt: Manuscrito em preparação
+  revista_it: Manoscritto in preparazione
+  resumen: Estudio cualitativo de experiencias escolares, pertenencia y agencia juvenil a partir de veinte entrevistas en profundidad a estudiantes venezolanos de secundaria y a sus madres.
+  claves: [Juventudes, Reconocimiento, Migración venezolana]
+  ficha: /trabajos/agencia-juvenil/
+  titulo_en: "Between xenophobia and recognition: youth agency in the school experiences of young Venezuelans in Arequipa"
+  titulo_it: "Tra xenofobia e riconoscimento: agency giovanile nelle esperienze scolastiche di giovani venezuelani ad Arequipa"
+  resumen_en: "Qualitative study of school experiences, belonging and youth agency based on twenty in-depth interviews with Venezuelan secondary students and their mothers."
+  resumen_it: "Studio qualitativo su esperienze scolastiche, appartenenza e agency giovanile basato su venti interviste in profondità a studenti venezuelani della scuola secondaria e alle loro madri."
+  titulo_pt: "Entre a xenofobia e o reconhecimento: agência juvenil nas experiências escolares de jovens venezuelanos em Arequipa"
+  resumen_pt: "Estudo qualitativo de experiências escolares, pertencimento e agência juvenil a partir de vinte entrevistas em profundidade com estudantes venezuelanos do ensino secundário e suas mães."

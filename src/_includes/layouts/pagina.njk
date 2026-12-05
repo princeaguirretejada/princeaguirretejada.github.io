@@ -1,0 +1,13 @@
+---
+layout: layouts/base.njk
+---
+{%- set lang = idioma.code if idioma else "es" %}
+{%- set T = textos[lang] %}
+<header class="pagina-cabeza">
+  <div class="marco">
+    {%- if migas %}<p class="migas"><a href="{{ migas.url | ruta(T) }}">{{ migas.texto }}</a></p>{% endif %}
+    <h1>{{ titular or title }}</h1>
+    {%- if entradilla %}<p class="entradilla">{{ entradilla }}</p>{% endif %}
+  </div>
+</header>
+{{ content | safe }}

@@ -1,0 +1,87 @@
+---
+clave: publicaciones
+---
+{%- set lang = idioma.code %}
+{%- set T = textos[lang] %}
+<section class="bloque bloque-ajustado">
+  <div class="marco" data-filtro data-uno="{{ T.publicaciones.uno }}" data-varios="{{ T.publicaciones.varios }}">
+    <div class="filtros js-solo">
+      <div class="filtros-botones" role="group" aria-label="{{ T.publicaciones.filtro_grupo }}">
+        <button type="button" data-f="todos" aria-pressed="true">{{ T.publicaciones.todos }}</button>
+        <button type="button" data-f="publicado" aria-pressed="false">{{ T.publicaciones.publicados }}</button>
+        <button type="button" data-f="manuscrito" aria-pressed="false">{{ T.publicaciones.en_preparacion }}</button>
+      </div>
+      <label class="buscador"><span>{{ T.publicaciones.buscar }}</span><input type="search" placeholder="{{ T.publicaciones.buscar_ph }}" data-buscar></label>
+    </div>
+    <p class="conteo js-solo" role="status" aria-live="polite" data-conteo></p>
+    <ul class="pubs">
+      {%- for p in publicaciones %}
+      <li class="pub" id="{{ p.id }}" data-estado="{{ 'manuscrito' if p.tipo == 'manuscrito' else 'publicado' }}">
+        <p class="pub-anio">{% if p.anio %}{{ p.anio }}{% else %}{{ T.tipos.en_curso }}{% endif %}</p>
+        <div class="pub-cuerpo">
+          <p class="etiqueta">{{ T.tipos[p.tipo] }}{% if p.indexacion %}. {{ T.publicaciones.indexada }} {{ p.indexacion }}{% endif %}</p>
+          <h2 lang="es"><a href="{{ T.rutas.manuscrito if p.ficha else (p.doi or p.enlace) }}">{{ p.titulo }}</a></h2>
+          {%- if lang != "es" %}<p class="titulo-trad">{{ p | loc("titulo", lang) }}</p>{% endif %}
+          <p class="autores">{{ p.autores | resaltarAutor | safe }}</p>
+          <p class="revista">{% if p.tipo == "articulo" %}<em>{{ p.revista }}</em>, {{ p.volumen }}({{ p.numero }}), {{ p.paginas }}{% else %}{{ p | loc("revista", lang) }}{% endif %}</p>
+          <p class="resumen">{{ p | loc("resumen", lang) }}</p>
+          <ul class="claves" lang="es">{% for c in p.claves %}<li>{{ c }}</li>{% endfor %}</ul>
+          <p class="pub-enlaces">
+            {%- if p.doi %}<a href="{{ p.doi }}">DOI</a>{% endif %}
+            {%- if p.enlace %}<a href="{{ p.enlace }}">{{ p.enlace_texto }}</a>{% endif %}
+            {%- if p.acceso_abierto %}<a href="{{ p.acceso_abierto }}">{{ T.publicaciones.acceso_abierto }} (Zenodo)</a>{% endif %}
+            {%- if p.escrito %}<a href="{{ textos.es.rutas.escritos }}{{ p.escrito }}/">{{ T.publicaciones.sintesis }}</a>{% endif %}
+            {%- if p.ficha %}<a href="{{ T.rutas.manuscrito }}">{{ T.publicaciones.ficha }}</a>{% endif %}
+          </p>
+          {%- if p.cita %}
+          <details class="cita">
+            <summary>{{ T.ui.como_citar }}</summary>
+            <p id="cita-{{ p.id }}" lang="es">{{ p.cita }}</p>
+            <button type="button" class="js-solo" data-copiar="cita-{{ p.id }}" data-ok="{{ T.ui.ref_copiada }}" data-error="{{ T.ui.copiar_error }}">{{ T.ui.copiar_ref }}</button>
+            <span class="aviso" role="status" aria-live="polite"></span>
+          </details>
+          {%- endif %}
+        </div>
+      </li>
+      {%- endfor %}
+    </ul>
+    <p class="vacio" data-vacio hidden>{{ T.publicaciones.vacio }}</p>
+    <div class="nota-perfiles">
+      <p>{{ T.publicaciones.nota }}</p>
+      <ul>{% for p in site.perfiles %}<li><a href="{{ p.url }}" rel="me">{{ p.nombre }}</a></li>{% endfor %}</ul>
+    </div>
+  </div>
+</section>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "name": {{ (T.publicaciones.titular + ", " + site.nombre_corto) | json | safe }},
+  "itemListElement": [
+  {%- set pubs = publicaciones | rejectattr("tipo", "equalto", "manuscrito") %}
+  {%- for p in pubs %}
+    {
+      "@type": "ListItem",
+      "position": {{ loop.index }},
+      "item": {
+        "@type": "{{ 'Thesis' if p.tipo == 'tesis' else ('Report' if p.tipo == 'informe' else 'ScholarlyArticle') }}",
+        "name": {{ p.titulo | json | safe }},
+        "headline": {{ p.titulo | json | safe }},
+        "author": { "@id": "{{ '/' | absoluta }}#persona" },
+        "datePublished": "{{ p.fecha | iso if p.fecha else p.anio }}",
+        {%- if p.tipo == "articulo" %}
+        "isPartOf": { "@type": "Periodical", "name": {{ p.revista | json | safe }} },
+        {%- endif %}
+        "abstract": {{ p.resumen | json | safe }},
+        "keywords": {{ p.claves | join(", ") | json | safe }},
+        {%- if p.doi %}
+        "sameAs": "{{ p.doi }}",
+        {%- endif %}
+        "url": "{{ (T.rutas.publicaciones + '#' + p.id) | absoluta }}",
+        "inLanguage": "es"
+      }
+    }{% if not loop.last %},{% endif %}
+  {%- endfor %}
+  ]
+}
+</script>

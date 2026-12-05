@@ -1,0 +1,36 @@
+---
+layout: layouts/pagina.njk
+---
+<section class="bloque bloque-ajustado">
+  <div class="marco perfil">
+    <aside class="perfil-lateral">
+      {%- if site.retrato %}
+      <img class="perfil-foto" src="{{ site.retrato }}" alt="Retrato de {{ site.nombre }}" width="400" height="500">
+      {%- else %}
+      <div class="perfil-signo" aria-hidden="true">{% trayectorias 3, 18 %}</div>
+      {%- endif %}
+      <p class="perfil-nombre">{{ site.nombre }}</p>
+      <p>{{ site.cargo }}<br>{{ site.ubicacion }}</p>
+      <ul class="perfil-enlaces">
+        {%- if site.cv %}<li><a class="boton" href="{{ site.cv }}">Descargar CV (PDF)</a></li>{% endif %}
+        {%- if site.orcid %}<li><a href="{{ site.orcid }}" rel="me">ORCID {{ site.orcid | replace('https://orcid.org/', '') }}</a></li>{% endif %}
+        {%- if site.scholar %}<li><a href="{{ site.scholar }}" rel="me">Google Scholar</a></li>{% endif %}
+        {%- if site.linkedin %}<li><a href="{{ site.linkedin }}" rel="me">LinkedIn</a></li>{% endif %}
+      </ul>
+    </aside>
+    <div class="prosa prosa-larga">
+      {{ content | safe }}
+      <h2>Formación académica</h2>
+      <ul class="formacion">
+        {%- for f in formacion %}
+        <li>
+          <p class="formacion-anio">{{ f.anio or "" }}</p>
+          <div><h3>{{ f.grado }}</h3><p>{{ f.institucion }}, {{ f.pais }}</p></div>
+        </li>
+        {%- endfor %}
+      </ul>
+      <p class="acciones"><button type="button" class="boton boton-sec js-solo" data-imprimir>Imprimir perfil</button></p>
+    </div>
+  </div>
+</section>
+{% include "partials/contacto-banda.njk" %}

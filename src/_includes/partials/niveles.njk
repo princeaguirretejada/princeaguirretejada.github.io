@@ -1,0 +1,11 @@
+<ol class="niveles">
+  {%- for n in T.agenda.niveles %}
+  <li class="nivel{% if loop.last %} nivel-ultimo{% endif %}">
+    <span class="nivel-nodo" aria-hidden="true"></span>
+    <p class="nivel-nombre">{{ n.nivel }}</p>
+    <h3>{{ n.pregunta }}</h3>
+    <p>{{ n.texto }}</p>
+    <p class="nivel-dialogo">{{ T.agenda.dialogo }} {{ n.dialogo }}</p>
+  </li>
+  {%- endfor %}
+</ol>

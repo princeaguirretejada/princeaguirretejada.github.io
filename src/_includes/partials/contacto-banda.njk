@@ -1,0 +1,10 @@
+<section class="banda" aria-labelledby="banda-t">
+  <div class="marco banda-fila">
+    <div class="banda-red" aria-hidden="true">{% red 23, "lamina" %}</div>
+    <div class="banda-texto">
+      <h2 id="banda-t">{{ T.banda.titulo }}</h2>
+      <p>{{ T.banda.texto }}</p>
+    </div>
+    <a class="boton boton-claro" href="mailto:{{ site.correo }}?subject={{ T.banda.asunto | urlencode }}">{{ T.banda.cta }}</a>
+  </div>
+</section>

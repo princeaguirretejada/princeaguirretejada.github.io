@@ -1,0 +1,23 @@
+---
+clave: actividades
+---
+{%- set lang = idioma.code %}
+{%- set T = textos[lang] %}
+{%- set prox = actividades | proximas(entorno.hoy) %}
+{%- set pas = actividades | pasadas(entorno.hoy) %}
+<section class="bloque bloque-ajustado">
+  <div class="marco marco-medio">
+    <h2 class="h-media">{{ T.actividades.proximas }}</h2>
+    {%- if prox.length %}
+    <ul class="agenda agenda-grande">
+      {%- for a in prox %}{% include "partials/actividad.njk" %}{% endfor %}
+    </ul>
+    {%- else %}
+    <p class="vacio">{{ T.actividades.vacio }} <a href="{{ T.rutas.contacto }}">{{ T.actividades.vacio_enlace }}</a>.</p>
+    {%- endif %}
+    <h2 class="h-media h-separada">{{ T.actividades.archivo }}</h2>
+    <ul class="agenda agenda-grande">
+      {%- for a in pas %}{% include "partials/actividad.njk" %}{% endfor %}
+    </ul>
+  </div>
+</section>

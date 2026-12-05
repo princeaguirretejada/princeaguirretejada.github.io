@@ -1,0 +1,322 @@
+# ─────────────────────────────────────────────────────────────
+# TESTI IN ITALIANO (stessa struttura di es.yml)
+# ─────────────────────────────────────────────────────────────
+
+rutas:
+  inicio: /it/
+  investigacion: /it/ricerca/
+  publicaciones: /it/pubblicazioni/
+  escritos: /it/scritti/
+  actividades: /it/attivita/
+  docencia: /it/didattica/
+  sobre: /it/chi-sono/
+  contacto: /it/contatti/
+  manuscrito: /it/lavori/agency-giovanile/
+
+menu:
+  - { clave: "investigacion", texto: "Ricerca" }
+  - { clave: "publicaciones", texto: "Pubblicazioni" }
+  - { clave: "escritos", texto: "Scritti" }
+  - { clave: "actividades", texto: "Attività" }
+  - { clave: "docencia", texto: "Didattica" }
+  - { clave: "sobre", texto: "Chi sono" }
+  - { clave: "contacto", texto: "Contatti" }
+
+meses: [gen, feb, mar, apr, mag, giu, lug, ago, set, ott, nov, dic]
+meses_largos: [gennaio, febbraio, marzo, aprile, maggio, giugno, luglio, agosto, settembre, ottobre, novembre, dicembre]
+
+ui:
+  saltar: Vai al contenuto
+  menu: Menu
+  idioma: Lingua
+  inicio: home
+  perfiles: Profili accademici
+  rss: Iscriviti agli scritti (RSS)
+  actualizado: Aggiornato a
+  derechos: Tutti i diritti riservati.
+  copiar_ref: Copia il riferimento
+  ref_copiada: Riferimento copiato.
+  copiar_enlace: Copia il link
+  enlace_copiado: Link copiato.
+  copiar_error: Seleziona il testo e copialo manualmente.
+  imprimir: Stampa
+  como_citar: Come citare (APA 7)
+  en_espanol: In spagnolo
+  minutos: min di lettura
+  retrato_alt: Ritratto di Prince Aguirre Tejada
+  red_alt: Comunità dense unite dai legami che le connettono, disegnate come una rete neurale
+  leyenda_red: Comunità dense e i legami che le connettono, una rete sociale letta con la grammatica di una rete neurale.
+
+tipos:
+  articulo: Articolo in rivista
+  tesis: Tesi di master
+  informe: Progetto e rapporto tecnico
+  capitulo: Capitolo di libro
+  libro: Libro
+  ponencia: Relazione a convegno
+  manuscrito: Manoscritto in preparazione
+  en_curso: In corso
+
+perfil:
+  cargo: Sociologo e ricercatore sociale
+  ubicacion: Perù
+  posicion: Sociologo. Studio la disuguaglianza educativa e il suo dialogo con la sociologia cognitiva e le neuroscienze sociali.
+  lema: Studio come la disuguaglianza sociale si iscrive nelle traiettorie educative, nelle istituzioni che la organizzano, nelle esperienze che la rendono visibile e nei corpi e nelle menti che la incorporano.
+  descripcion: Prince Aguirre Tejada, sociologo peruviano. Ricerca su disuguaglianza educativa, giovani migranti e prima infanzia, in dialogo con le neuroscienze sociali.
+
+inicio:
+  titulo_seo: Prince Aguirre Tejada, sociologo e ricercatore sociale
+  cta_investigacion: Scopri la mia ricerca
+  cta_publicaciones: Vedi le pubblicazioni
+  indexado: Produzione registrata su
+  agenda_ver: Vedi l'agenda di ricerca completa
+  trayectoria_titulo: Percorso
+  trayectoria_entrada: Dall'aula alle neuroscienze sociali, un percorso guidato dalla stessa domanda.
+  trayectoria_ver: Leggi la biografia completa
+  pub_titulo: Pubblicazioni
+  pub_ver: Tutta la produzione
+  leer_articulo: Leggi l'articolo
+  leer_sintesis: Leggi la sintesi (in spagnolo)
+  escritos_titulo: Scritti recenti
+  escritos_ver: Tutti gli scritti
+  escritos_vacio: Qui pubblicherò presto note di ricerca e brevi saggi.
+  actividades_titulo: Attività
+  actividades_ver: Agenda e archivio
+  proximas: Prossime
+  recientes: Recenti
+  docencia_titulo: Imparare a fare ricerca con giudizio
+  docencia_texto: Schede di lavoro per tesisti e docenti su come formulare il problema, giustificare le scelte di disegno e collegare le fasi di uno studio (in spagnolo).
+  docencia_cta: Vai a didattica e risorse
+
+banda:
+  titulo: Facciamo ricerca insieme?
+  texto: Mi interessa il dialogo con gruppi che studiano disuguaglianze educative, giovani, mobilità umana, politiche sociali e l'incontro tra sociologia e neuroscienze, attraverso progetti congiunti, seminari, revisione di disegni di ricerca o didattica.
+  cta: Scrivimi
+  asunto: Contatto accademico
+
+agenda:
+  titulo: Disuguaglianza incorporata
+  entrada: La mia agenda parte da una domanda classica della sociologia, come si riproduce la disuguaglianza, e la segue fino a un territorio ancora poco esplorato in America Latina, quello dei processi cognitivi, affettivi e dello sviluppo che mediano tra le condizioni sociali e le traiettorie educative.
+  puente: La categoria che unisce i tre livelli è quella di schemi di possibilità educativa, cioè ciò che bambine, bambini e giovani imparano a considerare possibile per sé.
+  dialogo: In dialogo con
+  niveles:
+    - nivel: Strutture
+      pregunta: Quali condizioni organizzano le opportunità?
+      texto: Classe sociale, territorio, migrazione e politiche pubbliche distribuiscono in modo diseguale accesso, cura e riconoscimento.
+      dialogo: la sociologia relazionale di Pierre Bourdieu e l'analisi delle politiche sociali
+    - nivel: Schemi
+      pregunta: Come si trasformano queste condizioni in aspettative?
+      texto: Disposizioni, schemi culturali e cornici interpretative orientano ciò che una persona si aspetta, tenta o scarta.
+      dialogo: la sociologia cognitiva (DiMaggio, Lizardo, Vaisey)
+    - nivel: Sviluppo
+      pregunta: Quale traccia lasciano nello sviluppo?
+      texto: Le avversità e il sostegno sociale sono legati a processi dello sviluppo come la regolazione emotiva, lo stress e le funzioni esecutive.
+      dialogo: le neuroscienze sociali e dello sviluppo (Noble, Hackman, Lipina)
+  lineas:
+    - id: desigualdad
+      nombre: Linea principale
+      titulo: Disuguaglianza incorporata e schemi di possibilità educativa
+      pregunta: Come imparano bambine, bambini e giovani ciò che possono diventare?
+      corto: Disposizioni, aspettative e agency in contesti diseguali, in dialogo con la sociologia cognitiva e le neuroscienze sociali.
+      texto: Studio come le condizioni sociali si trasformano in disposizioni, aspettative e schemi del possibile, e come questi si collegano all'agency giovanile e ai processi dello sviluppo. La linea costruisce un ponte tra sociologia dell'educazione e neuroscienze sociali, facendo attenzione a che il dialogo tra discipline non riduca il sociale al biologico.
+      enfoque: Disegno misto sequenziale, con una fase qualitativa che costruisce categorie situate e orienta una successiva fase quantitativa.
+      claves: [Disuguaglianza incorporata, Habitus, Schemi cognitivi, Neuroscienze sociali]
+      enlace: contacto
+      enlace_texto: Parliamo di questa linea
+    - id: migracion
+      nombre: Giovani, migrazione e scuola
+      titulo: Abitare la scuola, costruire appartenenza
+      pregunta: Come si negoziano riconoscimento ed esclusione nella vita scolastica?
+      corto: Esperienze scolastiche di studenti migranti, xenofobia, convivenza e forme di riconoscimento.
+      texto: Analizzo la scuola come spazio di legami, tensioni e possibilità di partecipazione per studenti in mobilità umana. Mi interessano la xenofobia quotidiana, le risposte istituzionali e i modi in cui i giovani agiscono di fronte all'esclusione. La linea comprende anche lo studio della convivenza e la prevenzione della violenza scolastica.
+      enfoque: Interviste in profondità con studenti e famiglie, revisione sistematica delle politiche e studi applicati sulla convivenza scolastica ad Arequipa.
+      claves: [Mobilità umana, Riconoscimento, Convivenza scolastica, Agency giovanile]
+      enlace: manuscrito
+      enlace_texto: Vedi il manoscritto sull'agency giovanile
+    - id: politicas
+      nombre: Prima infanzia e politiche sociali
+      titulo: Comprendere gli interventi dal territorio
+      pregunta: Come arrivano nella vita quotidiana le politiche di cura e di sviluppo infantile?
+      corto: Programmi per la prima infanzia, lavoro di cura comunitario e valutazione dei processi.
+      texto: Indago il rapporto tra disegno istituzionale, pratiche di intervento ed esperienze delle famiglie. Il mio lavoro sul Programma Nazionale Cuna Más ha esaminato come la formazione di chi si prende cura dei bambini e il ruolo delle operatrici comunitarie medino i risultati dello sviluppo nella prima infanzia.
+      enfoque: Studi di caso, valutazione dei processi e monitoraggio delle politiche sociali con attori regionali.
+      claves: [Sviluppo della prima infanzia, Cura, Valutazione dei processi]
+      enlace: publicaciones
+      ancla: actoras-comunales
+      enlace_texto: Leggi lo studio sulle operatrici comunitarie
+
+trayectoria:
+  - etapa: Sociologia e aula
+    cuando: Dal 2013
+    titulo: Una domanda nata a scuola
+    texto: Mi formo come sociologo all'Universidad Nacional de San Agustín de Arequipa. Insegnando con Enseña Perú osservo come le condizioni di vita dei miei studenti si traducono in aspettative sul loro futuro.
+  - etapa: Prima infanzia
+    cuando: 2018–2022
+    titulo: Cura, istituzioni e sviluppo
+    texto: Partecipo alla valutazione dei processi del Programma Nazionale Cuna Más e studio a Rioja (San Martín) come la formazione di chi si prende cura dei bambini incide sul loro sviluppo. Da questo lavoro nascono la mia tesi di master (PUCP–EAFIT) e il mio primo articolo.
+  - etapa: Mobilità umana
+    cuando: 2022–2024
+    titulo: La migrazione come esperienza scolastica
+    texto: Coordino un programma di assistenza a persone in mobilità umana. L'esperienza delle famiglie venezuelane sposta il mio sguardo verso la scuola come spazio di riconoscimento e di esclusione.
+  - etapa: Politiche e alta formazione
+    cuando: 2025–2026
+    titulo: Ricerca applicata e formazione di ricercatori
+    texto: Accompagno il monitoraggio delle politiche sociali e la prevenzione della violenza scolastica presso il Tavolo di concertazione per la lotta contro la povertà di Arequipa. Alla Escuela de Posgrado Newman dirigo i percorsi di conseguimento del titolo e seguo tesi di master.
+  - etapa: Orizzonte
+    cuando: Dal 2026
+    titulo: Sociologia e neuroscienze sociali
+    texto: Amplio la mia formazione in neuroscienze umane e in metodi avanzati di ricerca sociale per studiare come la disuguaglianza si incorpora in disposizioni, schemi e processi dello sviluppo.
+    horizonte: true
+
+investigacion:
+  title: Ricerca
+  titular: Come la disuguaglianza diventa traiettoria
+  entradilla: Un'agenda che collega strutture sociali, schemi culturali e processi dello sviluppo per comprendere ciò che bambine, bambini e giovani imparano a considerare possibile.
+  descripcion: Agenda di ricerca di Prince Aguirre Tejada su disuguaglianza incorporata, schemi di possibilità educativa, giovani migranti e prima infanzia, in dialogo con le neuroscienze sociali.
+  marco_titulo: Un quadro su tre livelli
+  lineas_titulo: Linee di ricerca
+  metodo_titulo: La domanda orienta il metodo
+  metodo:
+    - Lavoro con la ricerca qualitativa e con disegni misti. La scelta delle tecniche parte dal problema e dalle evidenze necessarie per comprenderlo.
+    - Integrare sociologia e neuroscienze richiede rigore in entrambe le direzioni, esplicitare la portata di ogni studio, mantenere tracciabili le decisioni analitiche ed evitare sia il determinismo biologico sia quello sociale.
+  metodo_cta: Vedi il mio approccio didattico
+
+publicaciones:
+  title: Pubblicazioni
+  titular: Pubblicazioni e lavori
+  entradilla: Articoli in riviste con revisione paritaria, una tesi di master, rapporti tecnici e manoscritti in preparazione su educazione, mobilità umana, prima infanzia e istituzioni. I titoli sono riportati nella lingua originale.
+  descripcion: Pubblicazioni di Prince Aguirre Tejada registrate su Google Scholar, ORCID e Scopus su infanzia migrante, politiche educative, prima infanzia e convivenza scolastica in Perù e Sud America.
+  filtro_grupo: Filtra per tipo
+  todos: Tutti
+  publicados: Pubblicati
+  en_preparacion: In preparazione
+  buscar: Cerca per tema o titolo
+  buscar_ph: Migrazione, cura, scuola…
+  uno: lavoro
+  varios: lavori
+  vacio: Nessun lavoro corrisponde ai criteri. Prova un'altra parola o scegli «Tutti».
+  nota: L'elenco completo e le citazioni sono aggiornati sui miei profili accademici.
+  acceso_abierto: Accesso aperto
+  sintesis: Sintesi divulgativa (in spagnolo)
+  ficha: Scheda del lavoro
+  indexada: Indicizzata in
+
+escritos:
+  title: Scritti
+  titular: Scritti
+  entradilla: Note di ricerca, brevi saggi e appunti di metodo. Un quaderno aperto in cui condivido risultati, letture e domande in corso.
+  descripcion: Note di ricerca e saggi di Prince Aguirre Tejada su disuguaglianza educativa, migrazione, politiche sociali, neuroscienze sociali e metodologia.
+  vacio: Non ci sono ancora scritti pubblicati.
+  borrador: Bozza, non pubblicata
+  nota_rss: Puoi seguire i nuovi scritti con qualsiasi lettore di feed tramite il canale RSS.
+  nota_idioma: Per ora la maggior parte dei testi è scritta in spagnolo.
+  volver: Torna a tutti gli scritti
+  citar_titulo: Come citare questo testo
+  compartir: Condividi su LinkedIn
+
+actividades:
+  title: Attività
+  titular: Attività
+  entradilla: Conferenze, relazioni a convegni, progetti e pubblicazioni. Ciò che è in programma e un archivio di quanto realizzato.
+  descripcion: Agenda accademica di Prince Aguirre Tejada, con conferenze, relazioni, progetti e pubblicazioni su educazione, migrazione e politiche sociali.
+  proximas: Prossime
+  archivo: Archivio
+  vacio: Al momento non ci sono attività in programma. Per invitarmi a un seminario, una conferenza o una lezione aperta,
+  vacio_enlace: scrivimi
+  mas: Maggiori informazioni
+
+docencia:
+  title: Didattica e risorse
+  titular: Imparare a fare ricerca con giudizio
+  entradilla: Accompagno percorsi che collegano domande rilevanti, scelte metodologiche e analisi delle evidenze. L'obiettivo è comprendere e giustificare ogni decisione di ricerca.
+  descripcion: Didattica post-laurea e supervisione metodologica di Prince Aguirre Tejada, con schede di lavoro su disegno della ricerca, campionamento qualitativo e metodi misti.
+  enfoque_titulo: Argomentare le scelte, riconoscerne la portata
+  pasos:
+    - { titulo: "Dal problema al disegno", texto: "Delimitare le domande e costruire una strategia praticabile per rispondervi." }
+    - { titulo: "Dal disegno al lavoro sul campo", texto: "Giustificare partecipanti, fonti e strumenti in relazione all'approccio." }
+    - { titulo: "Dalle informazioni all'analisi", texto: "Interpretare in modo tracciabile e riconoscere i limiti delle conclusioni." }
+  experiencia_titulo: Esperienza didattica
+  experiencia:
+    - Direzione dei percorsi di conseguimento del titolo e supervisione metodologica di tesi di master alla Escuela de Posgrado Newman.
+    - Didattica post-laurea in metodologia della ricerca e in negoziazione e risoluzione dei conflitti.
+    - Didattica post-laurea presso ESAN e accompagnamento di ricerche di laurea.
+    - Insegnante nella scuola di base con Enseña Perú e coordinamento accademico di programmi di formazione docente.
+  cuaderno_titulo: Quaderno di metodo
+  cuaderno_nota: Schede per tesisti e docenti, pensate come punto di partenza per la discussione metodologica. Disponibili in spagnolo.
+
+sobre:
+  title: Chi sono
+  titular: Un percorso tra ricerca e azione sociale
+  entradilla: Sociologia, politiche sociali e formazione metodologica, con lo sguardo rivolto all'incontro tra sociologia e neuroscienze sociali.
+  descripcion: Biografia di Prince Aguirre Tejada, sociologo (UNSA), master in Gestione Sociale (PUCP) e in Gestione di Imprese Sociali (EAFIT), ricercatore sulla disuguaglianza educativa con un orientamento verso le neuroscienze sociali.
+  bio:
+    - Sono sociologo, formato all'Universidad Nacional de San Agustín de Arequipa. La mia prima scuola di ricerca è stata l'aula, dove, come insegnante con Enseña Perú, ho visto da vicino come le condizioni di vita dei miei studenti si traducevano in aspettative, silenzi e scommesse sul futuro. Quella domanda, come si impara ciò che si considera possibile, mi accompagna da allora.
+    - L'ho seguita nel campo della prima infanzia. Nel Programma Nazionale Cuna Más ho partecipato alla valutazione dei processi e ho studiato, a Rioja (San Martín), come la formazione di chi si prende cura dei bambini incide sul loro sviluppo. Quel lavoro è diventato la mia tesi di master in Gestione Sociale alla Pontificia Universidad Católica del Perú, con doppio titolo presso l'Universidad EAFIT di Medellín, e un articolo sul ruolo istituzionale delle operatrici comunitarie.
+    - Tra il 2022 e il 2024 ho coordinato un programma di assistenza a persone in mobilità umana. L'esperienza delle famiglie venezuelane in Perù ha orientato il mio sguardo verso la scuola come spazio di riconoscimento e di esclusione, una linea che oggi sviluppo con ricerche sull'agency giovanile e con una revisione sistematica, pubblicata in una rivista indicizzata in Scopus, sulle politiche educative per l'infanzia migrante in Sud America.
+    - Presso il Tavolo di concertazione per la lotta contro la povertà di Arequipa accompagno il monitoraggio delle politiche sociali e progetti di prevenzione della violenza scolastica. Alla Escuela de Posgrado Newman dirigo i percorsi di conseguimento del titolo e seguo metodologicamente tesi di master.
+    - Oggi il mio lavoro si orienta verso un dialogo che ritengo necessario, quello tra sociologia della disuguaglianza, sociologia cognitiva e neuroscienze sociali. Voglio comprendere come le condizioni sociali si iscrivono in disposizioni, schemi e processi dello sviluppo, senza dimenticare che anche il biologico è plasmato socialmente. Per questo sto ampliando la mia formazione in neuroscienze umane e in metodi avanzati di ricerca sociale.
+  trayectoria_titulo: Percorso
+  formacion_titulo: Formazione
+  formacion:
+    - { grado: "Master in Gestione Sociale", institucion: "Pontificia Universidad Católica del Perú", anio: "2022" }
+    - { grado: "Master in Gestione di Imprese Sociali per l'Innovazione Sociale e lo Sviluppo Locale", institucion: "Universidad EAFIT, Colombia (doppio titolo)", anio: "2022" }
+    - { grado: "Master di II livello", institucion: "Università degli Studi di Verona", anio: "" }
+    - { grado: "Laurea in Sociologia", institucion: "Universidad Nacional de San Agustín de Arequipa", anio: "2013" }
+  curso_titulo: In corso
+  curso:
+    - { grado: "Diploma in Neuroscienze Umane e Neuropsicologia", institucion: "", anio: "2026" }
+    - { grado: "Master in Metodi Avanzati di Ricerca e Innovazione nell'Analisi Sociale", institucion: "Universidade da Coruña, Spagna", anio: "2026" }
+  cv: Scarica il CV (PDF)
+
+contacto:
+  title: Contatti
+  titular: Fare ricerca è anche conversare
+  entradilla: Mi interessa lo scambio con gruppi che studiano disuguaglianze educative, giovani, mobilità umana, politiche sociali e il dialogo tra sociologia e neuroscienze.
+  descripcion: Contatto accademico di Prince Aguirre Tejada per ricerca congiunta, conferenze, seminari, didattica e consulenza metodologica.
+  puntos_titulo: Punti d'incontro
+  puntos:
+    - { titulo: "Ricerca congiunta", texto: "Progetti, domande e approcci legati alle mie linee di ricerca." }
+    - { titulo: "Conferenze e seminari", texto: "Interventi su educazione, migrazione, riconoscimento, prima infanzia e disuguaglianza incorporata." }
+    - { titulo: "Didattica e metodologia", texto: "Formazione e consulenza su disegno della ricerca, lavoro sul campo e analisi nelle scienze sociali." }
+  tarjeta_titulo: Scrivimi direttamente
+  tarjeta_texto: Indica il tema, l'istituzione o il gruppo e lo scopo dello scambio. Rispondo personalmente, in spagnolo, inglese o italiano.
+  tarjeta_cta: Scrivi un'email
+
+manuscrito:
+  title: Tra xenofobia e riconoscimento
+  titular: "Tra xenofobia e riconoscimento: agency giovanile nelle esperienze scolastiche di giovani venezuelani ad Arequipa"
+  entradilla: Manoscritto di ricerca di Prince Aguirre Tejada. Titolo originale, «Entre la xenofobia y el reconocimiento».
+  descripcion: Studio qualitativo su agency giovanile, xenofobia e riconoscimento nelle esperienze scolastiche di studenti venezuelani della scuola secondaria ad Arequipa, Perù.
+  migas: Pubblicazioni e lavori
+  secciones:
+    - { titulo: "Il problema", texto: "L'iscrizione a scuola, da sola, non descrive le relazioni in cui si costruiscono appartenenza e riconoscimento. Questo lavoro esamina le esperienze di giovani venezuelani nelle scuole di Arequipa e i loro modi di agire di fronte all'esclusione." }
+    - { titulo: "Approccio", texto: "Studio qualitativo basato su venti interviste in profondità a dieci studenti venezuelani della scuola secondaria, tra i 15 e i 18 anni, e alle loro madri. L'analisi combina la codifica qualitativa con il confronto tra il racconto di ogni studente e quello della madre." }
+    - { titulo: "Domande che apre", texto: "Lo studio mette in relazione agency giovanile, sostegno familiare e legami scolastici. Si chiede quali possibilità di azione si aprano in queste esperienze e a quali condizioni siano accompagnate da riconoscimento." }
+  aviso: Manoscritto di ricerca. Questa scheda presenta il lavoro e non implica pubblicazione né accettazione editoriale. Il testo completo non è distribuito da questo sito.
+  cta: Parliamo di questa ricerca
+  ficha:
+    - { dt: "Tipo", dd: "Manoscritto" }
+    - { dt: "Approccio", dd: "Qualitativo" }
+    - { dt: "Contesto", dd: "Arequipa, Perù" }
+    - { dt: "Tecnica", dd: "Interviste in profondità" }
+  linea: Linea
+  linea_nombre: Giovani, migrazione e scuola
+
+recurso:
+  migas: Quaderno di metodo
+  ficha: Scheda di lavoro
+  para: Per
+  para_texto: Studenti, tesisti e docenti di scienze sociali
+  formato: Formato
+  formato_texto: Web, Markdown e stampa
+  version: Versione
+  nota: Materiale di orientamento. Non sostituisce la fondazione metodologica di ogni studio.
+  todas: Vedi tutte le schede
+  descargar: Scarica in Markdown
+  imprimir: Stampa la scheda
+
+error:
+  title: Pagina non trovata
+  titular: Questo indirizzo non porta a nessuna pagina
+  texto: Il link potrebbe essere cambiato. Riparti dalla home oppure consulta pubblicazioni e scritti.
+  inicio: Vai alla home

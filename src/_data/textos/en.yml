@@ -1,0 +1,322 @@
+# ─────────────────────────────────────────────────────────────
+# ENGLISH TEXTS (main version, served at the site root)
+# ─────────────────────────────────────────────────────────────
+
+rutas:
+  inicio: /
+  investigacion: /research/
+  publicaciones: /publications/
+  escritos: /writing/
+  actividades: /activities/
+  docencia: /teaching/
+  sobre: /about/
+  contacto: /contact/
+  manuscrito: /work/youth-agency/
+
+menu:
+  - { clave: "investigacion", texto: "Research" }
+  - { clave: "publicaciones", texto: "Publications" }
+  - { clave: "escritos", texto: "Writing" }
+  - { clave: "actividades", texto: "Activities" }
+  - { clave: "docencia", texto: "Teaching" }
+  - { clave: "sobre", texto: "About" }
+  - { clave: "contacto", texto: "Contact" }
+
+meses: [Jan, Feb, Mar, Apr, May, Jun, Jul, Aug, Sep, Oct, Nov, Dec]
+meses_largos: [January, February, March, April, May, June, July, August, September, October, November, December]
+
+ui:
+  saltar: Skip to content
+  menu: Menu
+  idioma: Language
+  inicio: home
+  perfiles: Academic profiles
+  rss: Subscribe to writing (RSS)
+  actualizado: Updated in
+  derechos: All rights reserved.
+  copiar_ref: Copy reference
+  ref_copiada: Reference copied.
+  copiar_enlace: Copy link
+  enlace_copiado: Link copied.
+  copiar_error: Select the text and copy it manually.
+  imprimir: Print
+  como_citar: How to cite (APA 7)
+  en_espanol: In Spanish
+  minutos: min read
+  retrato_alt: Portrait of Prince Aguirre Tejada
+  red_alt: Dense communities joined by the ties that connect them, drawn as a neural network
+  leyenda_red: Dense communities and the ties that connect them, a social network read through the grammar of a neural network.
+
+tipos:
+  articulo: Journal article
+  tesis: Master's thesis
+  informe: Project and technical report
+  capitulo: Book chapter
+  libro: Book
+  ponencia: Conference paper
+  manuscrito: Manuscript in preparation
+  en_curso: In progress
+
+perfil:
+  cargo: Sociologist and social researcher
+  ubicacion: Peru
+  posicion: Sociologist. I study educational inequality and its dialogue with cognitive sociology and social neuroscience.
+  lema: I study how social inequality becomes inscribed in educational trajectories, in the institutions that organise it, in the experiences that make it visible, and in the bodies and minds that embody it.
+  descripcion: Prince Aguirre Tejada, Peruvian sociologist. Research on educational inequality, migrant youth and early childhood, in dialogue with social neuroscience.
+
+inicio:
+  titulo_seo: Prince Aguirre Tejada, sociologist and social researcher
+  cta_investigacion: Explore my research
+  cta_publicaciones: See publications
+  indexado: Work listed on
+  agenda_ver: See the full research agenda
+  trayectoria_titulo: Trajectory
+  trayectoria_entrada: From the classroom to social neuroscience, a path guided by a single question.
+  trayectoria_ver: Read the full biography
+  pub_titulo: Publications
+  pub_ver: All publications
+  leer_articulo: Read the article
+  leer_sintesis: Read the summary (Spanish)
+  escritos_titulo: Recent writing
+  escritos_ver: All writing
+  escritos_vacio: Research notes and short essays will appear here soon.
+  actividades_titulo: Activities
+  actividades_ver: Agenda and archive
+  proximas: Upcoming
+  recientes: Recent
+  docencia_titulo: Learning to research with judgement
+  docencia_texto: Worksheets for thesis students and lecturers on framing the problem, justifying design decisions and connecting the phases of a study (in Spanish).
+  docencia_cta: Go to teaching and resources
+
+banda:
+  titulo: Shall we research together?
+  texto: I welcome dialogue with teams working on educational inequality, youth, human mobility, social policy and the meeting point between sociology and neuroscience, whether through joint projects, seminars, research design review or teaching.
+  cta: Write to me
+  asunto: Academic enquiry
+
+agenda:
+  titulo: Embodied inequality
+  entrada: My agenda starts from a classic sociological question, how inequality is reproduced, and follows it into territory still little explored in Latin America, the cognitive, affective and developmental processes that mediate between social conditions and educational trajectories.
+  puente: The category that links the three levels is that of schemas of educational possibility, that is, what children and young people learn to consider possible for themselves.
+  dialogo: In dialogue with
+  niveles:
+    - nivel: Structures
+      pregunta: What conditions organise opportunity?
+      texto: Social class, territory, migration and public policy distribute access, care and recognition unequally.
+      dialogo: Pierre Bourdieu's relational sociology and social policy analysis
+    - nivel: Schemas
+      pregunta: How do those conditions become expectations?
+      texto: Dispositions, cultural schemas and interpretive frames shape what a person expects, attempts or rules out.
+      dialogo: cognitive sociology (DiMaggio, Lizardo, Vaisey)
+    - nivel: Development
+      pregunta: What traces do they leave on development?
+      texto: Adversity and social support are related to developmental processes such as emotional regulation, stress and executive functions.
+      dialogo: social and developmental neuroscience (Noble, Hackman, Lipina)
+  lineas:
+    - id: desigualdad
+      nombre: Main line
+      titulo: Embodied inequality and schemas of educational possibility
+      pregunta: How do children and young people learn what they can become?
+      corto: Dispositions, expectations and agency in unequal contexts, in dialogue with cognitive sociology and social neuroscience.
+      texto: I study how social conditions turn into dispositions, expectations and schemas of the possible, and how these relate to youth agency and to developmental processes. This line builds a bridge between the sociology of education and social neuroscience, while making sure the dialogue between disciplines does not reduce the social to the biological.
+      enfoque: Sequential mixed-methods design, with a qualitative phase that builds situated categories and informs a subsequent quantitative phase.
+      claves: [Embodied inequality, Habitus, Cognitive schemas, Social neuroscience]
+      enlace: contacto
+      enlace_texto: Discuss this line with me
+    - id: migracion
+      nombre: Youth, migration and school
+      titulo: Inhabiting school, building belonging
+      pregunta: How are recognition and exclusion negotiated in school life?
+      corto: School experiences of migrant students, xenophobia, school climate and forms of recognition.
+      texto: I analyse school as a space of bonds, tensions and opportunities for participation among students in human mobility. I focus on everyday xenophobia, institutional responses and the ways young people act in the face of exclusion. This line also covers school climate and the prevention of school violence.
+      enfoque: In-depth interviews with students and families, a systematic review of policies, and applied studies of school climate in Arequipa.
+      claves: [Human mobility, Recognition, School climate, Youth agency]
+      enlace: manuscrito
+      enlace_texto: See the manuscript on youth agency
+    - id: politicas
+      nombre: Early childhood and social policy
+      titulo: Understanding interventions from the ground
+      pregunta: How do care and child development policies reach everyday life?
+      corto: Early childhood programmes, community care work and process evaluation.
+      texto: I research the relationship between institutional design, intervention practices and families' experiences. My work on Peru's National Programme Cuna Más examined how caregiver training and the role of community workers mediate early childhood development outcomes.
+      enfoque: Case studies, process evaluation and social policy monitoring with regional stakeholders.
+      claves: [Early childhood development, Care, Process evaluation]
+      enlace: publicaciones
+      ancla: actoras-comunales
+      enlace_texto: Read the study on community workers
+
+trayectoria:
+  - etapa: Sociology and the classroom
+    cuando: From 2013
+    titulo: A question born at school
+    texto: I train as a sociologist at the Universidad Nacional de San Agustín de Arequipa. Teaching with Enseña Perú, I see how my students' living conditions translate into expectations about their future.
+  - etapa: Early childhood
+    cuando: 2018–2022
+    titulo: Care, institutions and development
+    texto: I take part in the process evaluation of Peru's National Programme Cuna Más and study in Rioja (San Martín) how caregiver training shapes child development. This work leads to my master's thesis (PUCP–EAFIT) and my first article.
+  - etapa: Human mobility
+    cuando: 2022–2024
+    titulo: Migration as a school experience
+    texto: I coordinate a support programme for people in human mobility. The experience of Venezuelan families turns my attention to school as a space of recognition and exclusion.
+  - etapa: Policy and graduate education
+    cuando: 2025–2026
+    titulo: Applied research and training researchers
+    texto: I support social policy monitoring and school violence prevention at the Roundtable for the Fight against Poverty in Arequipa. At the Escuela de Posgrado Newman I lead degree completion processes and supervise master's theses.
+  - etapa: Horizon
+    cuando: 2026 onwards
+    titulo: Sociology and social neuroscience
+    texto: I am expanding my training in human neuroscience and advanced social research methods to study how inequality becomes embodied in dispositions, schemas and developmental processes.
+    horizonte: true
+
+investigacion:
+  title: Research
+  titular: How inequality becomes a trajectory
+  entradilla: An agenda that connects social structures, cultural schemas and developmental processes to understand what children and young people learn to consider possible.
+  descripcion: Research agenda of Prince Aguirre Tejada on embodied inequality, schemas of educational possibility, migrant youth and early childhood, in dialogue with social neuroscience.
+  marco_titulo: A three-level framework
+  lineas_titulo: Research lines
+  metodo_titulo: The question guides the method
+  metodo:
+    - I work with qualitative research and mixed-methods designs. The choice of techniques starts from the problem and from the evidence needed to understand it.
+    - Bringing sociology and neuroscience together demands rigour in both directions, making the scope of each study explicit, keeping analytical decisions traceable, and avoiding both biological and social determinism.
+  metodo_cta: See my teaching approach
+
+publicaciones:
+  title: Publications
+  titular: Publications and work
+  entradilla: Peer-reviewed journal articles, a master's thesis, technical reports and manuscripts in preparation on education, human mobility, early childhood and institutions. Titles are given in their original language.
+  descripcion: Publications by Prince Aguirre Tejada listed on Google Scholar, ORCID and Scopus on migrant children, education policy, early childhood and school climate in Peru and South America.
+  filtro_grupo: Filter by type
+  todos: All
+  publicados: Published
+  en_preparacion: In preparation
+  buscar: Search by topic or title
+  buscar_ph: Migration, care, school…
+  uno: item
+  varios: items
+  vacio: No items match. Try another word or choose «All».
+  nota: The full list and citations are kept up to date on my academic profiles.
+  acceso_abierto: Open access
+  sintesis: Plain-language summary (Spanish)
+  ficha: Work summary
+  indexada: Indexed in
+
+escritos:
+  title: Writing
+  titular: Writing
+  entradilla: Research notes, short essays and methodological notes. An open notebook where I share findings, readings and questions in progress.
+  descripcion: Research notes and essays by Prince Aguirre Tejada on educational inequality, migration, social policy, social neuroscience and methodology.
+  vacio: No writing published yet.
+  borrador: Draft, not published
+  nota_rss: You can follow new writing in any feed reader through the RSS feed.
+  nota_idioma: Most texts are currently written in Spanish.
+  volver: Back to all writing
+  citar_titulo: How to cite this text
+  compartir: Share on LinkedIn
+
+actividades:
+  title: Activities
+  titular: Activities
+  entradilla: Keynotes, conference papers, projects and publications. What is coming up and an archive of past work.
+  descripcion: Academic agenda of Prince Aguirre Tejada, with keynotes, conference papers, projects and publications on education, migration and social policy.
+  proximas: Upcoming
+  archivo: Archive
+  vacio: No activities are scheduled at the moment. To invite me to a seminar, lecture or open class,
+  vacio_enlace: write to me
+  mas: More information
+
+docencia:
+  title: Teaching and resources
+  titular: Learning to research with judgement
+  entradilla: I support processes that connect relevant questions, methodological decisions and the analysis of evidence. The aim is to understand and justify every research decision.
+  descripcion: Graduate teaching and methodological supervision by Prince Aguirre Tejada, with worksheets on research design, qualitative sampling and mixed methods.
+  enfoque_titulo: Arguing decisions, acknowledging their scope
+  pasos:
+    - { titulo: "From problem to design", texto: "Defining questions and building a feasible strategy to answer them." }
+    - { titulo: "From design to fieldwork", texto: "Justifying participants, sources and instruments in relation to the approach." }
+    - { titulo: "From information to analysis", texto: "Interpreting with traceability and recognising the limits of conclusions." }
+  experiencia_titulo: Teaching experience
+  experiencia:
+    - Leading degree completion processes and supervising master's theses at the Escuela de Posgrado Newman.
+    - Graduate teaching in research methodology and in negotiation and conflict resolution.
+    - Graduate teaching at ESAN and supervision of undergraduate research.
+    - School teacher with Enseña Perú and academic coordination of teacher training programmes.
+  cuaderno_titulo: Methods notebook
+  cuaderno_nota: Worksheets for thesis students and lecturers, conceived as a starting point for methodological discussion. Available in Spanish.
+
+sobre:
+  title: About
+  titular: A trajectory between research and social action
+  entradilla: Sociology, social policy and methodological training, with my sights set on the meeting point between sociology and social neuroscience.
+  descripcion: Biography of Prince Aguirre Tejada, sociologist (UNSA) with master's degrees in Social Management (PUCP) and Social Enterprise Management (EAFIT), researching educational inequality with a focus on social neuroscience.
+  bio:
+    - I am a sociologist trained at the Universidad Nacional de San Agustín de Arequipa. My first research school was the classroom, where, as a teacher with Enseña Perú, I saw at close range how my students' living conditions turned into expectations, silences and bets about the future. That question, how people learn what they consider possible, has stayed with me ever since.
+    - I followed it into early childhood. At Peru's National Programme Cuna Más I took part in process evaluation and studied, in Rioja (San Martín), how the training of caregivers shapes child development. That work became my master's thesis in Social Management at the Pontificia Universidad Católica del Perú, with a double degree from Universidad EAFIT in Medellín, and an article on the institutional role of community workers.
+    - Between 2022 and 2024 I coordinated a support programme for people in human mobility. The experience of Venezuelan families in Peru turned my attention to school as a space of recognition and exclusion, a line I now pursue through research on youth agency and a systematic review, published in a Scopus-indexed journal, of education policy for migrant children in South America.
+    - At the Roundtable for the Fight against Poverty in Arequipa I support social policy monitoring and school violence prevention projects. At the Escuela de Posgrado Newman I lead degree completion processes and provide methodological supervision for master's theses.
+    - Today my work is moving towards a dialogue I consider necessary, between the sociology of inequality, cognitive sociology and social neuroscience. I want to understand how social conditions become inscribed in dispositions, schemas and developmental processes, without losing sight of the fact that biology is also socially shaped. To this end I am expanding my training in human neuroscience and advanced social research methods.
+  trayectoria_titulo: Trajectory
+  formacion_titulo: Education
+  formacion:
+    - { grado: "Master in Social Management", institucion: "Pontificia Universidad Católica del Perú", anio: "2022" }
+    - { grado: "Master in Social Enterprise Management for Social Innovation and Local Development", institucion: "Universidad EAFIT, Colombia (double degree)", anio: "2022" }
+    - { grado: "Second-level Master (Master di II livello)", institucion: "Università degli Studi di Verona, Italy", anio: "" }
+    - { grado: "Licentiate in Sociology", institucion: "Universidad Nacional de San Agustín de Arequipa", anio: "2013" }
+  curso_titulo: In progress
+  curso:
+    - { grado: "Diploma in Human Neuroscience and Neuropsychology", institucion: "", anio: "2026" }
+    - { grado: "Master in Advanced Research Methods and Innovation in Social Analysis", institucion: "Universidade da Coruña, Spain", anio: "2026" }
+  cv: Download CV (PDF)
+
+contacto:
+  title: Contact
+  titular: Research is also conversation
+  entradilla: I welcome exchanges with teams working on educational inequality, youth, human mobility, social policy and the dialogue between sociology and neuroscience.
+  descripcion: Academic contact for Prince Aguirre Tejada, for joint research, lectures, seminars, teaching and methodological advice.
+  puntos_titulo: Ways to collaborate
+  puntos:
+    - { titulo: "Joint research", texto: "Projects, questions and approaches related to my research lines." }
+    - { titulo: "Lectures and seminars", texto: "Talks on education, migration, recognition, early childhood and embodied inequality." }
+    - { titulo: "Teaching and methodology", texto: "Training and advice on research design, fieldwork and analysis in the social sciences." }
+  tarjeta_titulo: Write to me directly
+  tarjeta_texto: Tell me the topic, your institution or team, and the purpose of the exchange. I reply personally, in Spanish, English or Italian.
+  tarjeta_cta: Compose an email
+
+manuscrito:
+  title: Between xenophobia and recognition
+  titular: "Between xenophobia and recognition: youth agency in the school experiences of young Venezuelans in Arequipa"
+  entradilla: Research manuscript by Prince Aguirre Tejada. Original title, «Entre la xenofobia y el reconocimiento».
+  descripcion: Qualitative study of youth agency, xenophobia and recognition in the school experiences of Venezuelan secondary students in Arequipa, Peru.
+  migas: Publications and work
+  secciones:
+    - { titulo: "The problem", texto: "Enrolment alone does not describe the relationships in which belonging and recognition are built. This study examines the experiences of young Venezuelans in schools in Arequipa and the ways they act in the face of exclusion." }
+    - { titulo: "Approach", texto: "A qualitative study based on twenty in-depth interviews with ten Venezuelan secondary students aged 15 to 18 and their mothers. The analysis combines qualitative coding with a comparison between each student's account and their mother's." }
+    - { titulo: "Questions it opens", texto: "The study connects youth agency, family support and school relationships. It asks what possibilities for action open up in these experiences and under what conditions they come with recognition." }
+  aviso: Research manuscript. This page presents the work and does not imply publication or editorial acceptance. The full text is not distributed from this site.
+  cta: Discuss this research
+  ficha:
+    - { dt: "Type", dd: "Manuscript" }
+    - { dt: "Approach", dd: "Qualitative" }
+    - { dt: "Context", dd: "Arequipa, Peru" }
+    - { dt: "Technique", dd: "In-depth interviews" }
+  linea: Line
+  linea_nombre: Youth, migration and school
+
+recurso:
+  migas: Methods notebook
+  ficha: Worksheet
+  para: For
+  para_texto: Social science students, thesis writers and lecturers
+  formato: Format
+  formato_texto: Web, Markdown and print
+  version: Version
+  nota: Guidance material. It does not replace the methodological grounding of each study.
+  todas: See all worksheets
+  descargar: Download as Markdown
+  imprimir: Print worksheet
+
+error:
+  title: Page not found
+  titular: This address does not lead to a page
+  texto: The link may have changed. Start again from the home page or browse publications and writing.
+  inicio: Go to home page

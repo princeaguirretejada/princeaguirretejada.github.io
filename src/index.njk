@@ -1,0 +1,160 @@
+---
+layout: layouts/base.njk
+claseCuerpo: portada
+clave: inicio
+pagination:
+  data: idiomas
+  size: 1
+  alias: idioma
+  addAllPagesToCollections: true
+permalink: "{{ textos[idioma.code].rutas.inicio }}"
+---
+{%- set lang = idioma.code %}
+{%- set T = textos[lang] %}
+{%- set destacada = publicaciones | selectattr("destacado") | first %}
+<section class="heroe" aria-labelledby="nombre">
+  <div class="marco heroe-rejilla">
+    <div class="heroe-texto">
+      <h1 id="nombre" class="heroe-nombre">Prince<br>Aguirre Tejada</h1>
+      <p class="heroe-posicion">{{ T.perfil.posicion }}</p>
+      <p class="heroe-lema">{{ T.perfil.lema }}</p>
+      <div class="acciones">
+        <a class="boton" href="{{ T.rutas.investigacion }}">{{ T.inicio.cta_investigacion }}</a>
+        <a class="boton boton-sec" href="{{ T.rutas.publicaciones }}">{{ T.inicio.cta_publicaciones }}</a>
+      </div>
+    </div>
+    <figure class="heroe-figura">
+      {% red 5, "heroe", T.ui.red_alt %}
+      <img class="retrato" src="{{ site.retrato }}" alt="{{ T.ui.retrato_alt }}" width="900" height="980" fetchpriority="high">
+    </figure>
+  </div>
+  <div class="indexado">
+    <div class="marco indexado-fila">
+      <p>{{ T.inicio.indexado }}</p>
+      <ul>{% for p in site.perfiles %}<li><a href="{{ p.url }}" rel="me">{{ p.nombre }}</a></li>{% endfor %}</ul>
+    </div>
+  </div>
+</section>
+
+<section class="bloque" aria-labelledby="agenda-t">
+  <div class="marco agenda-rejilla">
+    <div class="agenda-intro">
+      <h2 id="agenda-t">{{ T.agenda.titulo }}</h2>
+      <p class="entradilla">{{ T.agenda.entrada }}</p>
+      <p class="agenda-puente">{{ T.agenda.puente }}</p>
+      <p><a class="enlace-ver" href="{{ T.rutas.investigacion }}">{{ T.inicio.agenda_ver }}</a></p>
+    </div>
+    {% include "partials/niveles.njk" %}
+  </div>
+  <div class="marco">
+    <ul class="lineas">
+      {%- for l in T.agenda.lineas %}
+      <li class="linea">
+        <p class="linea-nombre">{{ l.nombre }}</p>
+        <h3 class="linea-pregunta"><a href="{{ T.rutas.investigacion }}#{{ l.id }}">{{ l.pregunta }}</a></h3>
+        <p>{{ l.corto }}</p>
+      </li>
+      {%- endfor %}
+    </ul>
+  </div>
+</section>
+
+<section class="bloque bloque-piedra" aria-labelledby="tray-t">
+  <div class="marco">
+    <div class="bloque-cabeza">
+      <div>
+        <h2 id="tray-t">{{ T.inicio.trayectoria_titulo }}</h2>
+        <p class="bloque-nota">{{ T.inicio.trayectoria_entrada }}</p>
+      </div>
+      <a class="enlace-ver" href="{{ T.rutas.sobre }}">{{ T.inicio.trayectoria_ver }}</a>
+    </div>
+    {% include "partials/trayectoria.njk" %}
+  </div>
+</section>
+
+<section class="bloque" aria-labelledby="pub-t">
+  <div class="marco">
+    <div class="bloque-cabeza">
+      <h2 id="pub-t">{{ T.inicio.pub_titulo }}</h2>
+      <a class="enlace-ver" href="{{ T.rutas.publicaciones }}">{{ T.inicio.pub_ver }}</a>
+    </div>
+    <div class="pub-rejilla">
+      <article class="pub-destacada">
+        <p class="etiqueta">{{ T.tipos.articulo }}, {{ destacada.anio }}. {{ T.publicaciones.indexada }} {{ destacada.indexacion }}</p>
+        <h3 lang="es"><a href="{{ destacada.doi }}">{{ destacada.titulo }}</a></h3>
+        {%- if lang != "es" %}<p class="titulo-trad">{{ destacada | loc("titulo", lang) }}</p>{% endif %}
+        <p class="autores">{{ destacada.autores | resaltarAutor | safe }}</p>
+        <p class="revista"><em>{{ destacada.revista }}</em>, {{ destacada.volumen }}({{ destacada.numero }}), {{ destacada.paginas }}</p>
+        <p class="resumen">{{ destacada | loc("resumen", lang) }}</p>
+        <div class="acciones">
+          <a class="boton" href="{{ destacada.doi }}">{{ T.inicio.leer_articulo }}</a>
+          {%- if destacada.escrito %}<a class="boton boton-sec" href="{{ textos.es.rutas.escritos }}{{ destacada.escrito }}/">{{ T.inicio.leer_sintesis }}</a>{% endif %}
+        </div>
+      </article>
+      <ul class="pub-lista">
+        {%- for p in publicaciones %}{% if not p.destacado %}
+        <li>
+          <p class="etiqueta">{{ T.tipos[p.tipo] }}{% if p.anio %}, {{ p.anio }}{% endif %}</p>
+          <h3 lang="es"><a href="{{ (T.rutas.manuscrito) if p.ficha else (T.rutas.publicaciones + '#' + p.id) }}">{{ p.titulo }}</a></h3>
+          <p class="revista">{{ p | loc("revista", lang) }}</p>
+        </li>
+        {%- endif %}{% endfor %}
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="bloque bloque-piedra" aria-labelledby="cuaderno-t">
+  <div class="marco">
+    <h2 id="cuaderno-t" class="visualmente-oculto">{{ T.inicio.escritos_titulo }}, {{ T.inicio.actividades_titulo }}</h2>
+    <div class="cuaderno">
+      <div>
+        <div class="bloque-cabeza">
+          <h2 class="h-media">{{ T.inicio.escritos_titulo }}</h2>
+          <a class="enlace-ver" href="{{ T.rutas.escritos }}">{{ T.inicio.escritos_ver }}</a>
+        </div>
+        <ul class="entradas">
+          {%- for e in collections.escritos | limite(3) %}
+          <li class="entrada">
+            <p class="entrada-meta"><time datetime="{{ e.date | iso }}">{{ e.date | fecha(T) }}</time><span>{{ e.data.categoria }}</span>{% if (e.data.idiomaTexto or "es") != lang %}<span class="marca-idioma">{{ T.ui.en_espanol }}</span>{% endif %}</p>
+            <h3 lang="{{ e.data.idiomaTexto or 'es' }}"><a href="{{ e.url }}">{{ e.data.title }}</a></h3>
+            <p lang="{{ e.data.idiomaTexto or 'es' }}">{{ e.data.description }}</p>
+          </li>
+          {%- else %}
+          <li class="vacio">{{ T.inicio.escritos_vacio }}</li>
+          {%- endfor %}
+        </ul>
+      </div>
+      <div>
+        <div class="bloque-cabeza">
+          <h2 class="h-media">{{ T.inicio.actividades_titulo }}</h2>
+          <a class="enlace-ver" href="{{ T.rutas.actividades }}">{{ T.inicio.actividades_ver }}</a>
+        </div>
+        {%- set prox = actividades | proximas(entorno.hoy) %}
+        {%- set lista = prox if prox.length else (actividades | pasadas(entorno.hoy)) %}
+        <p class="sub">{% if prox.length %}{{ T.inicio.proximas }}{% else %}{{ T.inicio.recientes }}{% endif %}</p>
+        <ul class="agenda">
+          {%- set compacta = true %}
+          {%- for a in lista | limite(3) %}{% include "partials/actividad.njk" %}{% endfor %}
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="bloque" aria-labelledby="doc-t">
+  <div class="marco docencia-avance">
+    <div>
+      <h2 id="doc-t">{{ T.inicio.docencia_titulo }}</h2>
+      <p class="entradilla">{{ T.inicio.docencia_texto }}</p>
+      <a class="boton boton-sec" href="{{ T.rutas.docencia }}">{{ T.inicio.docencia_cta }}</a>
+    </div>
+    <ul class="fichas">
+      {%- for r in collections.recursos %}
+      <li><a href="{{ r.url }}" lang="es"><span class="etiqueta">{{ r.data.area }}</span>{{ r.data.title }}</a></li>
+      {%- endfor %}
+    </ul>
+  </div>
+</section>
+
+{% include "partials/contacto-banda.njk" %}

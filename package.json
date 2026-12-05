@@ -1,0 +1,17 @@
+{
+  "name": "web-prince-aguirre",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sitio académico de Prince Luis Aguirre Tejada",
+  "type": "module",
+  "scripts": {
+    "build": "eleventy",
+    "start": "eleventy --serve"
+  },
+  "dependencies": {
+    "@11ty/eleventy": "^3.1.8",
+    "@11ty/eleventy-plugin-rss": "^3.1.0",
+    "js-yaml": "^5.5.0"
+  },
+  "engines": { "node": ">=20" }
+}

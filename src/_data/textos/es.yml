@@ -1,0 +1,324 @@
+# ─────────────────────────────────────────────────────────────
+# TEXTOS EN ESPAÑOL
+# Inglés (en.yml, versión principal), portugués (pt.yml) e italiano (it.yml) siguen la misma estructura.
+# Si cambias algo aquí, actualiza también los otros dos archivos.
+# ─────────────────────────────────────────────────────────────
+
+rutas:
+  inicio: /es/
+  investigacion: /es/investigacion/
+  publicaciones: /es/publicaciones/
+  escritos: /es/escritos/
+  actividades: /es/actividades/
+  docencia: /es/docencia/
+  sobre: /es/sobre-mi/
+  contacto: /es/contacto/
+  manuscrito: /es/trabajos/agencia-juvenil/
+
+menu:
+  - { clave: "investigacion", texto: "Investigación" }
+  - { clave: "publicaciones", texto: "Publicaciones" }
+  - { clave: "escritos", texto: "Escritos" }
+  - { clave: "actividades", texto: "Actividades" }
+  - { clave: "docencia", texto: "Docencia" }
+  - { clave: "sobre", texto: "Sobre mí" }
+  - { clave: "contacto", texto: "Contacto" }
+
+meses: [ene, feb, mar, abr, may, jun, jul, ago, sep, oct, nov, dic]
+meses_largos: [enero, febrero, marzo, abril, mayo, junio, julio, agosto, septiembre, octubre, noviembre, diciembre]
+
+ui:
+  saltar: Saltar al contenido
+  menu: Menú
+  idioma: Idioma
+  inicio: inicio
+  perfiles: Perfiles académicos
+  rss: Suscribirse a los escritos (RSS)
+  actualizado: Actualizado en
+  derechos: Todos los derechos reservados.
+  copiar_ref: Copiar referencia
+  ref_copiada: Referencia copiada.
+  copiar_enlace: Copiar enlace
+  enlace_copiado: Enlace copiado.
+  copiar_error: Selecciona el texto y cópialo manualmente.
+  imprimir: Imprimir
+  como_citar: Cómo citar (APA 7)
+  en_espanol: En español
+  minutos: min de lectura
+  retrato_alt: Retrato de Prince Aguirre Tejada
+  red_alt: Comunidades densas unidas por vínculos que las conectan, dibujadas como una red neuronal
+  leyenda_red: Comunidades densas y los vínculos que las conectan, una red social leída con la gramática de una red neuronal.
+
+tipos:
+  articulo: Artículo en revista
+  tesis: Tesis de maestría
+  informe: Proyecto e informe técnico
+  capitulo: Capítulo de libro
+  libro: Libro
+  ponencia: Ponencia
+  manuscrito: Manuscrito en preparación
+  en_curso: En curso
+
+perfil:
+  cargo: Sociólogo e investigador social
+  ubicacion: Perú
+  posicion: Sociólogo. Investigo la desigualdad educativa y su diálogo con la sociología cognitiva y la neurociencia social.
+  lema: Estudio cómo la desigualdad social se inscribe en las trayectorias educativas, en las instituciones que la organizan, en las experiencias que la hacen visible y en los cuerpos y las mentes que la incorporan.
+  descripcion: Prince Aguirre Tejada, sociólogo peruano. Investiga desigualdad educativa, juventudes migrantes y primera infancia, en diálogo con la neurociencia social.
+
+inicio:
+  titulo_seo: Prince Aguirre Tejada, sociólogo e investigador social
+  cta_investigacion: Conocer mi investigación
+  cta_publicaciones: Ver publicaciones
+  indexado: Producción registrada en
+  agenda_ver: Ver la agenda completa
+  trayectoria_titulo: Trayectoria
+  trayectoria_entrada: Del aula a la neurociencia social, un recorrido guiado por la misma pregunta.
+  trayectoria_ver: Leer la biografía completa
+  pub_titulo: Publicaciones
+  pub_ver: Toda la producción
+  leer_articulo: Leer el artículo
+  leer_sintesis: Leer la síntesis
+  escritos_titulo: Escritos recientes
+  escritos_ver: Todos los escritos
+  escritos_vacio: Pronto publicaré aquí notas de investigación y ensayos breves.
+  actividades_titulo: Actividades
+  actividades_ver: Agenda y archivo
+  proximas: Próximas
+  recientes: Recientes
+  docencia_titulo: Aprender a investigar con criterio
+  docencia_texto: Fichas de trabajo para tesistas y docentes sobre cómo formular el problema, justificar las decisiones de diseño y conectar las fases de un estudio.
+  docencia_cta: Ir a docencia y recursos
+
+banda:
+  titulo: ¿Investigamos juntos?
+  texto: Me interesa el diálogo con equipos que estudian desigualdades educativas, juventudes, movilidad humana, políticas sociales y el encuentro entre sociología y neurociencia, sea en proyectos conjuntos, seminarios, revisión de diseños o docencia.
+  cta: Escribirme
+  asunto: Contacto académico
+
+agenda:
+  titulo: Desigualdad incorporada
+  entrada: Mi agenda parte de una pregunta clásica de la sociología, cómo se reproduce la desigualdad, y la sigue hasta un territorio todavía poco explorado en América Latina, el de los procesos cognitivos, afectivos y del desarrollo que median entre las condiciones sociales y las trayectorias educativas.
+  puente: La categoría que articula los tres niveles es la de esquemas de posibilidad educativa, es decir, aquello que niñas, niños y jóvenes aprenden a considerar posible para sí mismos.
+  dialogo: En diálogo con
+  niveles:
+    - nivel: Estructuras
+      pregunta: ¿Qué condiciones organizan las oportunidades?
+      texto: Clase social, territorio, migración y políticas públicas distribuyen de manera desigual el acceso, el cuidado y el reconocimiento.
+      dialogo: la sociología relacional de Pierre Bourdieu y el análisis de políticas sociales
+    - nivel: Esquemas
+      pregunta: ¿Cómo se convierten esas condiciones en expectativas?
+      texto: Disposiciones, esquemas culturales y marcos de interpretación orientan lo que una persona espera, intenta o descarta.
+      dialogo: la sociología cognitiva (DiMaggio, Lizardo, Vaisey)
+    - nivel: Desarrollo
+      pregunta: ¿Qué huella dejan en el desarrollo?
+      texto: La adversidad y el apoyo social se relacionan con procesos del desarrollo como la regulación emocional, el estrés y las funciones ejecutivas.
+      dialogo: la neurociencia social y del desarrollo (Noble, Hackman, Lipina)
+  lineas:
+    - id: desigualdad
+      nombre: Línea principal
+      titulo: Desigualdad incorporada y esquemas de posibilidad educativa
+      pregunta: ¿Cómo aprenden niñas, niños y jóvenes lo que pueden llegar a ser?
+      corto: Disposiciones, expectativas y agencia en contextos desiguales, en diálogo con la sociología cognitiva y la neurociencia social.
+      texto: Estudio cómo las condiciones sociales se convierten en disposiciones, expectativas y esquemas de lo posible, y cómo estos se relacionan con la agencia juvenil y con procesos del desarrollo. La línea tiende un puente entre la sociología de la educación y la neurociencia social, cuidando que el diálogo entre disciplinas no reduzca lo social a lo biológico.
+      enfoque: Diseño mixto secuencial, con una fase cualitativa que construye categorías situadas y orienta una fase cuantitativa posterior.
+      claves: [Desigualdad incorporada, Habitus, Esquemas cognitivos, Neurociencia social]
+      enlace: contacto
+      enlace_texto: Conversar sobre esta línea
+    - id: migracion
+      nombre: Juventudes, migración y escuela
+      titulo: Habitar la escuela, construir pertenencia
+      pregunta: ¿Cómo se negocian el reconocimiento y la exclusión en la vida escolar?
+      corto: Experiencias escolares de estudiantes migrantes, xenofobia, convivencia y formas de reconocimiento.
+      texto: Analizo la escuela como espacio de vínculos, tensiones y posibilidades de participación para estudiantes en movilidad humana. Me interesan la xenofobia cotidiana, las respuestas institucionales y las formas en que las y los jóvenes actúan frente a la exclusión. La línea incluye el estudio de la convivencia y la prevención de la violencia escolar.
+      enfoque: Entrevistas en profundidad con estudiantes y familias, revisión sistemática de políticas y estudios aplicados de convivencia escolar en Arequipa.
+      claves: [Movilidad humana, Reconocimiento, Convivencia escolar, Agencia juvenil]
+      enlace: manuscrito
+      enlace_texto: Ver el manuscrito sobre agencia juvenil
+    - id: politicas
+      nombre: Primera infancia y políticas sociales
+      titulo: Comprender las intervenciones desde el territorio
+      pregunta: ¿Cómo llegan las políticas de cuidado y desarrollo infantil a la vida cotidiana?
+      corto: Programas de primera infancia, trabajo de cuidado comunitario y evaluación de procesos.
+      texto: Investigo la relación entre diseño institucional, prácticas de intervención y experiencias de las familias. Mi trabajo en el Programa Nacional Cuna Más examinó cómo la formación de quienes cuidan y el rol de las actoras comunales median los resultados del desarrollo infantil temprano.
+      enfoque: Estudios de caso, evaluación de procesos y seguimiento de políticas sociales con actores regionales.
+      claves: [Desarrollo infantil temprano, Cuidado, Evaluación de procesos]
+      enlace: publicaciones
+      ancla: actoras-comunales
+      enlace_texto: Leer el estudio sobre actoras comunales
+
+trayectoria:
+  - etapa: Sociología y aula
+    cuando: Desde 2013
+    titulo: Una pregunta que nace en la escuela
+    texto: Me formo como sociólogo en la Universidad Nacional de San Agustín de Arequipa. Como profesor con Enseña Perú observo cómo las condiciones de vida de mis estudiantes se traducen en expectativas sobre su futuro.
+  - etapa: Primera infancia
+    cuando: 2018–2022
+    titulo: Cuidado, instituciones y desarrollo
+    texto: Participo en la evaluación de procesos del Programa Nacional Cuna Más y estudio en Rioja (San Martín) cómo la formación de quienes cuidan incide en el desarrollo infantil. De ese trabajo nacen mi tesis de maestría (PUCP–EAFIT) y mi primer artículo.
+  - etapa: Movilidad humana
+    cuando: 2022–2024
+    titulo: La migración como experiencia escolar
+    texto: Coordino un programa de atención a población en movilidad humana. La experiencia de las familias venezolanas desplaza mi mirada hacia la escuela como espacio de reconocimiento y de exclusión.
+  - etapa: Políticas y posgrado
+    cuando: 2025–2026
+    titulo: Investigación aplicada y formación de investigadores
+    texto: Acompaño el seguimiento de políticas sociales y la prevención de la violencia escolar desde la Mesa de Concertación para la Lucha contra la Pobreza en Arequipa. En la Escuela de Posgrado Newman dirijo procesos de obtención de grado y asesoro tesis de maestría.
+  - etapa: Horizonte
+    cuando: 2026 en adelante
+    titulo: Sociología y neurociencia social
+    texto: Amplío mi formación en neurociencia humana y en métodos avanzados de investigación social para estudiar cómo la desigualdad se incorpora en disposiciones, esquemas y procesos del desarrollo.
+    horizonte: true
+
+investigacion:
+  title: Investigación
+  titular: Cómo la desigualdad se vuelve trayectoria
+  entradilla: Una agenda que conecta estructuras sociales, esquemas culturales y procesos del desarrollo para comprender lo que niñas, niños y jóvenes aprenden a considerar posible.
+  descripcion: Agenda de investigación de Prince Aguirre Tejada sobre desigualdad incorporada, esquemas de posibilidad educativa, juventudes migrantes y primera infancia, en diálogo con la neurociencia social.
+  marco_titulo: Un marco en tres niveles
+  lineas_titulo: Líneas de investigación
+  metodo_titulo: La pregunta orienta el método
+  metodo:
+    - Trabajo con investigación cualitativa y diseños mixtos. La elección de técnicas parte del problema y de la evidencia necesaria para comprenderlo.
+    - Integrar sociología y neurociencia exige rigor en ambos sentidos, explicitar el alcance de cada estudio, mantener la trazabilidad de las decisiones analíticas y evitar tanto el determinismo biológico como el social.
+  metodo_cta: Ver mi enfoque docente
+
+publicaciones:
+  title: Publicaciones
+  titular: Publicaciones y trabajos
+  entradilla: Artículos en revistas con revisión por pares, tesis, informes técnicos y manuscritos en preparación sobre educación, movilidad humana, primera infancia e instituciones.
+  descripcion: Publicaciones de Prince Aguirre Tejada en Google Scholar, ORCID y Scopus sobre infancia migrante, políticas educativas, primera infancia y convivencia escolar en el Perú y Sudamérica.
+  filtro_grupo: Filtrar por tipo
+  todos: Todos
+  publicados: Publicados
+  en_preparacion: En preparación
+  buscar: Buscar por tema o título
+  buscar_ph: Migración, cuidado, escuela…
+  uno: trabajo
+  varios: trabajos
+  vacio: No hay trabajos con esos criterios. Prueba otra palabra o elige «Todos».
+  nota: La lista completa y las citas se actualizan en mis perfiles académicos.
+  acceso_abierto: Acceso abierto
+  sintesis: Síntesis divulgativa
+  ficha: Ficha del trabajo
+  indexada: Indexada en
+
+escritos:
+  title: Escritos
+  titular: Escritos
+  entradilla: Notas de investigación, ensayos breves y apuntes de método. Un cuaderno abierto donde comparto hallazgos, lecturas y preguntas en desarrollo.
+  descripcion: Notas de investigación y ensayos de Prince Aguirre Tejada sobre desigualdad educativa, migración, políticas sociales, neurociencia social y metodología.
+  vacio: Todavía no hay escritos publicados.
+  borrador: Borrador, no se publica
+  nota_rss: Puedes seguir los nuevos escritos con un lector de noticias mediante el canal RSS.
+  nota_idioma: ""
+  volver: Volver a todos los escritos
+  citar_titulo: Cómo citar este texto
+  compartir: Compartir en LinkedIn
+
+actividades:
+  title: Actividades
+  titular: Actividades
+  entradilla: Conferencias, ponencias, proyectos y publicaciones. Una agenda de lo que viene y un archivo de lo realizado.
+  descripcion: Agenda académica de Prince Aguirre Tejada, con conferencias, ponencias, proyectos y publicaciones sobre educación, migración y políticas sociales.
+  proximas: Próximas
+  archivo: Archivo
+  vacio: No hay actividades programadas por ahora. Para invitarme a un seminario, una conferencia o una clase abierta,
+  vacio_enlace: escríbeme
+  mas: Más información
+
+docencia:
+  title: Docencia y recursos
+  titular: Aprender a investigar con criterio
+  entradilla: Acompaño procesos que conectan preguntas relevantes, decisiones metodológicas y análisis de evidencia. El propósito es comprender y justificar cada decisión de investigación.
+  descripcion: Docencia de posgrado y asesoría metodológica de Prince Aguirre Tejada, con fichas de trabajo sobre diseño de investigación, muestreo cualitativo y métodos mixtos.
+  enfoque_titulo: Argumentar las decisiones, reconocer sus alcances
+  pasos:
+    - { titulo: "Del problema al diseño", texto: "Delimitar preguntas y construir una estrategia viable para responderlas." }
+    - { titulo: "Del diseño al trabajo de campo", texto: "Justificar participantes, fuentes e instrumentos en relación con el enfoque." }
+    - { titulo: "De la información al análisis", texto: "Interpretar con trazabilidad y reconocer los límites de las conclusiones." }
+  experiencia_titulo: Experiencia docente
+  experiencia:
+    - Dirección de procesos de obtención de grado y asesoría metodológica de tesis de maestría en la Escuela de Posgrado Newman.
+    - Docencia de posgrado en metodología de la investigación y en negociación y resolución de conflictos.
+    - Docencia de posgrado en ESAN y acompañamiento de investigaciones de pregrado.
+    - Profesor de educación básica con Enseña Perú y coordinación académica de programas de formación docente.
+  cuaderno_titulo: Cuaderno metodológico
+  cuaderno_nota: Fichas para tesistas y docentes, pensadas como punto de partida para la discusión metodológica.
+
+sobre:
+  title: Sobre mí
+  titular: Una trayectoria entre la investigación y la acción social
+  entradilla: Sociología, políticas sociales y formación metodológica, con un horizonte puesto en el encuentro entre la sociología y la neurociencia social.
+  descripcion: Biografía de Prince Aguirre Tejada, sociólogo (UNSA), magíster en Gerencia Social (PUCP) y en Gerencia de Empresas Sociales (EAFIT), investigador en desigualdad educativa con proyección hacia la neurociencia social.
+  bio:
+    - Soy sociólogo por la Universidad Nacional de San Agustín de Arequipa. Mi primera escuela de investigación fue el aula, donde, como profesor con Enseña Perú, vi de cerca cómo las condiciones de vida de mis estudiantes se traducían en expectativas, silencios y apuestas sobre el futuro. Esa pregunta, cómo se aprende lo que se considera posible, me acompaña desde entonces.
+    - La seguí en el campo de la primera infancia. En el Programa Nacional Cuna Más participé en la evaluación de procesos y estudié, en Rioja (San Martín), cómo la formación de quienes cuidan incide en el desarrollo infantil. Ese trabajo se convirtió en mi tesis de maestría en Gerencia Social en la Pontificia Universidad Católica del Perú, con doble titulación en la Universidad EAFIT de Medellín, y en un artículo sobre el rol institucional de las actoras comunales.
+    - Entre 2022 y 2024 coordiné un programa de atención a población en movilidad humana. La experiencia de las familias venezolanas en el Perú orientó mi mirada hacia la escuela como espacio de reconocimiento y de exclusión, una línea que hoy desarrollo en investigaciones sobre agencia juvenil y en una revisión sistemática, publicada en una revista indexada en Scopus, sobre políticas educativas e infancia migrante en Sudamérica.
+    - Desde la Mesa de Concertación para la Lucha contra la Pobreza en Arequipa acompaño el seguimiento de políticas sociales y proyectos de prevención de la violencia escolar. En la Escuela de Posgrado Newman dirijo procesos de obtención de grado y asesoro metodológicamente tesis de maestría.
+    - Hoy mi trabajo se orienta hacia un diálogo que considero necesario, el de la sociología de la desigualdad con la sociología cognitiva y la neurociencia social. Me interesa comprender cómo las condiciones sociales se inscriben en disposiciones, esquemas y procesos del desarrollo, sin perder de vista que lo biológico también se construye socialmente. Para ello amplío mi formación en neurociencia humana y en métodos avanzados de investigación social.
+  trayectoria_titulo: Trayectoria
+  formacion_titulo: Formación académica
+  formacion:
+    - { grado: "Magíster en Gerencia Social", institucion: "Pontificia Universidad Católica del Perú", anio: "2022" }
+    - { grado: "Magíster en Gerencia de Empresas Sociales para la Innovación Social y el Desarrollo Local", institucion: "Universidad EAFIT, Colombia (doble titulación)", anio: "2022" }
+    - { grado: "Máster de II nivel", institucion: "Università degli Studi di Verona, Italia", anio: "" }
+    - { grado: "Licenciado en Sociología", institucion: "Universidad Nacional de San Agustín de Arequipa", anio: "2013" }
+  curso_titulo: En curso
+  curso:
+    - { grado: "Diplomado en Neurociencia Humana y Neuropsicología", institucion: "", anio: "2026" }
+    - { grado: "Máster en Métodos Avanzados de Investigación e Innovación en el Análisis Social", institucion: "Universidade da Coruña, España", anio: "2026" }
+  cv: Descargar CV (PDF)
+
+contacto:
+  title: Contacto
+  titular: Investigar también es conversar
+  entradilla: Me interesa el intercambio con equipos que estudian desigualdades educativas, juventudes, movilidad humana, políticas sociales y el diálogo entre sociología y neurociencia.
+  descripcion: Contacto académico de Prince Aguirre Tejada para investigación conjunta, conferencias, seminarios, docencia y asesoría metodológica.
+  puntos_titulo: Puntos de encuentro
+  puntos:
+    - { titulo: "Investigación conjunta", texto: "Proyectos, preguntas y enfoques vinculados a mis líneas de investigación." }
+    - { titulo: "Conferencias y seminarios", texto: "Intervenciones sobre educación, migración, reconocimiento, primera infancia y desigualdad incorporada." }
+    - { titulo: "Docencia y metodología", texto: "Formación y asesoría en diseño, trabajo de campo y análisis en ciencias sociales." }
+  tarjeta_titulo: Escríbeme directamente
+  tarjeta_texto: Indica el tema, la institución o el equipo, y el propósito del intercambio. Respondo personalmente.
+  tarjeta_cta: Redactar un correo
+
+manuscrito:
+  title: Entre la xenofobia y el reconocimiento
+  titular: "Entre la xenofobia y el reconocimiento: agencia juvenil en las experiencias escolares de jóvenes venezolanos en Arequipa"
+  entradilla: Manuscrito de investigación de Prince Aguirre Tejada.
+  descripcion: Estudio cualitativo sobre agencia juvenil, xenofobia y reconocimiento en las experiencias escolares de estudiantes venezolanos de secundaria en Arequipa, Perú.
+  migas: Publicaciones y trabajos
+  secciones:
+    - { titulo: "El problema", texto: "El acceso a la matrícula escolar no describe por sí solo las relaciones en las que se construyen la pertenencia y el reconocimiento. Este trabajo examina las experiencias de jóvenes venezolanos en escuelas de Arequipa y sus formas de actuar frente a relaciones de exclusión." }
+    - { titulo: "Abordaje", texto: "Estudio cualitativo basado en veinte entrevistas en profundidad a diez estudiantes venezolanos de secundaria, de 15 a 18 años, y a sus madres. El análisis combina codificación cualitativa y el contraste entre los relatos de cada estudiante y los de su madre." }
+    - { titulo: "Preguntas que abre", texto: "El estudio pone en relación agencia juvenil, apoyos familiares y vínculos escolares. Interesa comprender qué posibilidades de actuación se abren en estas experiencias y en qué condiciones se acompañan de reconocimiento." }
+  aviso: Manuscrito de investigación. Esta ficha presenta el trabajo y no implica publicación ni aceptación editorial. El texto completo no se distribuye desde este sitio.
+  cta: Conversar sobre esta investigación
+  ficha:
+    - { dt: "Tipo", dd: "Manuscrito" }
+    - { dt: "Enfoque", dd: "Cualitativo" }
+    - { dt: "Contexto", dd: "Arequipa, Perú" }
+    - { dt: "Técnica", dd: "Entrevistas en profundidad" }
+  linea: Línea
+  linea_nombre: Juventudes, migración y escuela
+
+recurso:
+  migas: Cuaderno metodológico
+  ficha: Ficha de trabajo
+  para: Para
+  para_texto: Estudiantes, tesistas y docentes de ciencias sociales
+  formato: Formato
+  formato_texto: Lectura web, Markdown e impresión
+  version: Versión
+  nota: Material de orientación. No sustituye la fundamentación metodológica de cada estudio.
+  todas: Ver todas las fichas
+  descargar: Descargar en Markdown
+  imprimir: Imprimir ficha
+
+error:
+  title: Página no encontrada
+  titular: Esta dirección no lleva a ninguna página
+  texto: Puede que el enlace haya cambiado. Continúa desde el inicio o revisa las publicaciones y los escritos.
+  inicio: Ir al inicio

@@ -1,0 +1,10 @@
+<li>
+  <time datetime="{{ a.fecha | iso }}">{{ a.fecha | fecha(T) }}</time>
+  <div>
+    <p class="etiqueta">{{ a | loc("tipo", lang) }}</p>
+    <h3>{% if a.enlace and compacta %}<a href="{{ a.enlace | ruta(T) }}">{{ a | loc("titulo", lang) }}</a>{% else %}{{ a | loc("titulo", lang) }}{% endif %}</h3>
+    <p class="agenda-lugar">{{ a | loc("evento", lang) }}{% if a.lugar %}, {{ a | loc("lugar", lang) }}{% endif %}</p>
+    {%- if a.descripcion and not compacta %}<p>{{ a | loc("descripcion", lang) }}</p>{% endif %}
+    {%- if a.enlace and not compacta %}<p><a class="enlace-ver" href="{{ a.enlace | ruta(T) }}">{{ (a | loc("enlace_texto", lang)) or T.actividades.mas }}</a></p>{% endif %}
+  </div>
+</li>

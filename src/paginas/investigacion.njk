@@ -1,0 +1,49 @@
+---
+clave: investigacion
+---
+{%- set lang = idioma.code %}
+{%- set T = textos[lang] %}
+<section class="bloque bloque-ajustado">
+  <div class="marco agenda-rejilla">
+    <div class="agenda-intro">
+      <h2>{{ T.investigacion.marco_titulo }}</h2>
+      <p class="entradilla">{{ T.agenda.entrada }}</p>
+      <p class="agenda-puente">{{ T.agenda.puente }}</p>
+      <figure class="lamina">
+        {% red 9, "lamina", T.ui.red_alt %}
+        <figcaption>{{ T.ui.leyenda_red }}</figcaption>
+      </figure>
+    </div>
+    {% include "partials/niveles.njk" %}
+  </div>
+</section>
+<section class="bloque bloque-piedra" aria-labelledby="lineas-t">
+  <div class="marco">
+    <h2 id="lineas-t" class="titulo-seccion">{{ T.investigacion.lineas_titulo }}</h2>
+    {%- for l in T.agenda.lineas %}
+    <article class="linea-detalle" id="{{ l.id }}">
+      <div>
+        <p class="linea-nombre">{{ l.nombre }}</p>
+        <h3 class="linea-titulo">{{ l.titulo }}</h3>
+        <ul class="claves">{% for c in l.claves %}<li>{{ c }}</li>{% endfor %}</ul>
+      </div>
+      <div class="prosa">
+        <p class="linea-pregunta-grande">{{ l.pregunta }}</p>
+        <p>{{ l.texto }}</p>
+        <p class="enfoque">{{ l.enfoque }}</p>
+        <p><a class="enlace-ver" href="{{ (l.enlace | ruta(T)) }}{% if l.ancla %}#{{ l.ancla }}{% endif %}">{{ l.enlace_texto }}</a></p>
+      </div>
+    </article>
+    {%- endfor %}
+  </div>
+</section>
+<section class="bloque">
+  <div class="marco dos-col">
+    <h2>{{ T.investigacion.metodo_titulo }}</h2>
+    <div class="prosa">
+      {%- for p in T.investigacion.metodo %}<p>{{ p }}</p>{% endfor %}
+      <p><a class="enlace-ver" href="{{ T.rutas.docencia }}">{{ T.investigacion.metodo_cta }}</a></p>
+    </div>
+  </div>
+</section>
+{% include "partials/contacto-banda.njk" %}

@@ -1,0 +1,20 @@
+---
+layout: layouts/base.njk
+title: Page not found
+permalink: /404.html
+noindex: true
+eleventyExcludeFromCollections: true
+idioma: { code: en }
+---
+<section class="bloque error">
+  <div class="marco marco-medio">
+    <p class="error-num">404</p>
+    {%- for i in idiomas %}
+    {%- set E = textos[i.code] %}
+    <div class="error-idioma" lang="{{ i.code }}">
+      {% if loop.first %}<h1>{{ E.error.titular }}</h1>{% else %}<p class="error-titular">{{ E.error.titular }}</p>{% endif %}
+      <p>{{ E.error.texto }} <a href="{{ E.rutas.inicio }}">{{ E.error.inicio }}</a></p>
+    </div>
+    {%- endfor %}
+  </div>
+</section>

@@ -1,0 +1,32 @@
+---
+layout: layouts/base.njk
+---
+{%- set T = textos.es %}
+<header class="pagina-cabeza">
+  <div class="marco">
+    <p class="migas"><a href="{{ T.rutas.docencia }}#recursos">{{ T.recurso.migas }}</a></p>
+    <p class="etiqueta">{{ T.recurso.ficha }}, {{ area | lower }}</p>
+    <h1>{{ title }}</h1>
+    <p class="entradilla">{{ description }}</p>
+  </div>
+</header>
+<section class="bloque bloque-ajustado">
+  <div class="marco con-lateral">
+    <article class="prosa prosa-larga">
+      {{ content | safe }}
+      <p class="acciones">
+        {%- if descarga %}<a class="boton boton-sec" href="{{ descarga }}" download>{{ T.recurso.descargar }}</a>{% endif %}
+        <button class="boton boton-sec js-solo" type="button" data-imprimir>{{ T.recurso.imprimir }}</button>
+      </p>
+    </article>
+    <aside class="lateral">
+      <dl>
+        <dt>{{ T.recurso.para }}</dt><dd>{{ T.recurso.para_texto }}</dd>
+        <dt>{{ T.recurso.formato }}</dt><dd>{{ T.recurso.formato_texto }}</dd>
+        <dt>{{ T.recurso.version }}</dt><dd>{{ site.actualizado | mesAnio(T) }}</dd>
+      </dl>
+      <p class="nota">{{ T.recurso.nota }}</p>
+      <p><a class="enlace-ver" href="{{ T.rutas.docencia }}#recursos">{{ T.recurso.todas }}</a></p>
+    </aside>
+  </div>
+</section>

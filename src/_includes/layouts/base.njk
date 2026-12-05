@@ -1,0 +1,66 @@
+<!doctype html>
+{%- set lang = idioma.code if idioma else "es" %}
+{%- set T = textos[lang] %}
+<html lang="{{ lang }}">
+<head>
+{% include "partials/head.njk" %}
+</head>
+<body class="{{ claseCuerpo }}">
+<a class="saltar" href="#contenido">{{ T.ui.saltar }}</a>
+<header class="cabecera">
+  <div class="marco cabecera-fila">
+    <a class="marca" href="{{ T.rutas.inicio }}" aria-label="{{ site.nombre_corto }}, {{ T.ui.inicio }}">
+      {% signo %}
+      <span>{{ site.nombre_corto }}</span>
+    </a>
+    <div class="cabecera-der">
+      <nav class="idiomas" aria-label="{{ T.ui.idioma }}">
+        <ul>
+        {%- for i in idiomas %}
+          {%- set destino = textos[i.code].rutas[clave] if clave else textos[i.code].rutas.inicio %}
+          <li><a href="{{ destino }}" hreflang="{{ i.hreflang }}" lang="{{ i.code }}" title="{{ i.nombre }}"{% if i.code == lang %} aria-current="true"{% endif %}>{{ i.corto }}</a></li>
+        {%- endfor %}
+        </ul>
+      </nav>
+      <button class="boton-menu" type="button" aria-expanded="false" aria-controls="menu-principal" data-menu>{{ T.ui.menu }}</button>
+    </div>
+    <nav id="menu-principal" class="menu" aria-label="{{ T.ui.menu }}">
+      <ul>
+      {%- for item in T.menu %}
+        {%- set url = T.rutas[item.clave] %}
+        <li><a href="{{ url }}"{% if clave == item.clave or seccion == item.clave %} aria-current="page"{% endif %}>{{ item.texto }}</a></li>
+      {%- endfor %}
+      </ul>
+      <ul class="idiomas-movil" aria-label="{{ T.ui.idioma }}">
+      {%- for i in idiomas %}
+        {%- set destino = textos[i.code].rutas[clave] if clave else textos[i.code].rutas.inicio %}
+        <li><a href="{{ destino }}" hreflang="{{ i.hreflang }}" lang="{{ i.code }}"{% if i.code == lang %} aria-current="true"{% endif %}>{{ i.nombre }}</a></li>
+      {%- endfor %}
+      </ul>
+    </nav>
+  </div>
+</header>
+<main id="contenido">
+{{ content | safe }}
+</main>
+<footer class="pie">
+  <div class="marco pie-fila">
+    <div class="pie-firma">
+      <p class="pie-nombre">{{ site.nombre_corto }}</p>
+      <p>{{ T.perfil.cargo }}, {{ T.perfil.ubicacion }}</p>
+      <p><a href="mailto:{{ site.correo }}">{{ site.correo }}</a></p>
+    </div>
+    <nav class="pie-enlaces" aria-label="{{ T.ui.perfiles }}">
+      <ul>
+        {%- for p in site.perfiles %}<li><a href="{{ p.url }}" rel="me">{{ p.nombre }}</a></li>{% endfor %}
+        <li><a href="/feed.xml">{{ T.ui.rss }}</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="marco pie-legal">
+    <p>© {{ entorno.anio }} {{ site.nombre }}. {{ T.ui.derechos }} {{ T.ui.actualizado }} {{ site.actualizado | mesAnio(T) }}.</p>
+  </div>
+</footer>
+<script src="/assets/js/site.js" defer></script>
+</body>
+</html>

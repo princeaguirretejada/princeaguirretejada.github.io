@@ -1,0 +1,68 @@
+# ─────────────────────────────────────────────────────────────
+# Identidad del sitio. Edita aquí tus datos principales.
+# Los campos vacíos ("") se ocultan automáticamente.
+# ─────────────────────────────────────────────────────────────
+
+nombre: Prince Luis Aguirre Tejada
+nombre_corto: Prince Aguirre Tejada          # nombre académico visible en todo el sitio
+variantes_nombre:                            # ayudan a Google a unir tus registros dispersos
+  - Prince Aguirre Tejada
+  - Prince Aguirre-Tejada
+  - Prince L. Aguirre-Tejada
+  - Prince Luis Aguirre-Tejada
+  - P. L. Aguirre-Tejada
+cargo: Sociólogo e investigador social
+ubicacion: Perú
+afiliacion: Escuela de Posgrado Newman
+
+# Línea bajo el nombre en la portada.
+posicion: Sociólogo. Investigo la desigualdad educativa y su diálogo con la sociología cognitiva y la neurociencia social.
+
+# Frase-tesis de la portada.
+lema: Estudio cómo la desigualdad social se inscribe en las trayectorias educativas, en las instituciones que la organizan, en las experiencias que la hacen visible y en los cuerpos y las mentes que la incorporan.
+
+# Texto para Google y las redes al compartir la portada (150–160 caracteres).
+descripcion: Prince Aguirre Tejada, sociólogo peruano. Investiga desigualdad educativa, juventudes migrantes y primera infancia, en diálogo con la neurociencia social.
+
+# Temas por los que quieres ser encontrado (alimentan los metadatos).
+temas:
+  - Desigualdad educativa
+  - Neurociencia social
+  - Sociología del desarrollo
+  - Ecología social
+  - Juventudes y migración
+  - Primera infancia y políticas sociales
+  - Métodos cualitativos y mixtos
+
+correo: prince.aguirre@pucp.edu.pe
+orcid: https://orcid.org/0000-0001-5628-4653
+scholar: https://scholar.google.com/citations?user=NRDOUuAAAAAJ&hl=es
+linkedin: https://www.linkedin.com/in/princeaguirre/
+
+# Perfiles académicos (aparecen en portada, «Sobre mí», contacto y pie).
+perfiles:
+  - nombre: Google Scholar
+    url: https://scholar.google.com/citations?user=NRDOUuAAAAAJ&hl=es
+  - nombre: ORCID
+    url: https://orcid.org/0000-0001-5628-4653
+  - nombre: CTI Vitae (Concytec)
+    url: https://dina.concytec.gob.pe/appDirectorioCTI/VerDatosInvestigador.do?id_investigador=62277
+  - nombre: Academia.edu
+    url: https://pucp.academia.edu/PRINCELUISAGUIRRETEJADA
+  - nombre: LinkedIn
+    url: https://www.linkedin.com/in/princeaguirre/
+
+# Fotografías.
+retrato: /assets/img/prince-aguirre-tejada.webp           # recorte sin fondo (portada y «Sobre mí»)
+retrato_cuadrado: /assets/img/prince-aguirre-tejada-cuadrado.jpg   # datos para Google
+
+# CV en PDF: súbelo a src/assets/documentos/ y escribe aquí su ruta, p. ej. /assets/documentos/cv-prince-aguirre-tejada.pdf
+cv: ""
+
+# Código de verificación de Google Search Console (solo el valor de content="...").
+google_verificacion: ""
+
+# Imagen al compartir en redes (1200 × 630).
+imagen_social: /assets/img/tarjeta-social.png
+
+actualizado: 2026-12-05

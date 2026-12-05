@@ -1,0 +1,45 @@
+---
+clave: sobre
+---
+{%- set lang = idioma.code %}
+{%- set T = textos[lang] %}
+<section class="bloque bloque-ajustado">
+  <div class="marco perfil">
+    <aside class="perfil-lateral">
+      <figure class="perfil-foto">
+        {% red 31, "lamina" %}
+        <img src="{{ site.retrato }}" alt="{{ T.ui.retrato_alt }}" width="900" height="980" loading="lazy">
+      </figure>
+      <p class="perfil-nombre">{{ site.nombre_corto }}</p>
+      <p class="perfil-cargo">{{ T.perfil.cargo }}<br>{{ T.perfil.ubicacion }}</p>
+      <ul class="perfil-enlaces">
+        {%- if site.cv %}<li><a class="boton" href="{{ site.cv }}">{{ T.sobre.cv }}</a></li>{% endif %}
+        {%- for p in site.perfiles %}<li><a href="{{ p.url }}" rel="me">{{ p.nombre }}</a></li>{% endfor %}
+        <li><a href="mailto:{{ site.correo }}">{{ site.correo }}</a></li>
+      </ul>
+    </aside>
+    <div class="prosa prosa-larga">
+      {%- for p in T.sobre.bio %}<p{% if loop.first %} class="bio-inicio"{% endif %}>{{ p }}</p>{% endfor %}
+      <h2>{{ T.sobre.formacion_titulo }}</h2>
+      <ul class="formacion">
+        {%- for f in T.sobre.formacion %}
+        <li><p class="formacion-anio">{{ f.anio }}</p><div><h3>{{ f.grado }}</h3><p>{{ f.institucion }}</p></div></li>
+        {%- endfor %}
+      </ul>
+      <h2>{{ T.sobre.curso_titulo }}</h2>
+      <ul class="formacion formacion-curso">
+        {%- for f in T.sobre.curso %}
+        <li><p class="formacion-anio">{{ f.anio }}</p><div><h3>{{ f.grado }}</h3>{% if f.institucion %}<p>{{ f.institucion }}</p>{% endif %}</div></li>
+        {%- endfor %}
+      </ul>
+      <p class="acciones"><button type="button" class="boton boton-sec js-solo" data-imprimir>{{ T.ui.imprimir }}</button></p>
+    </div>
+  </div>
+</section>
+<section class="bloque bloque-piedra" aria-labelledby="tray-t">
+  <div class="marco">
+    <h2 id="tray-t" class="titulo-seccion">{{ T.sobre.trayectoria_titulo }}</h2>
+    {% include "partials/trayectoria.njk" %}
+  </div>
+</section>
+{% include "partials/contacto-banda.njk" %}
