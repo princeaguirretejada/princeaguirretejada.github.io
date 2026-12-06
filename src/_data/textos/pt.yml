@@ -260,7 +260,7 @@ sobre:
   formacion:
     - { grado: "Mestre em Gerência Social", institucion: "Pontificia Universidad Católica del Perú", anio: "2022" }
     - { grado: "Mestre em Gestão de Empresas Sociais para a Inovação Social e o Desenvolvimento Local", institucion: "Universidad EAFIT, Colômbia (dupla titulação)", anio: "2022" }
-    - { grado: "Máster de II nível", institucion: "Università degli Studi di Verona, Itália", anio: "" }
+    - { grado: "Máster de II nível", institucion: "Università degli Studi di Verona, Itália", anio: "2024" }
     - { grado: "Bacharel e licenciado em Sociologia", institucion: "Universidad Nacional de San Agustín de Arequipa", anio: "2013" }
   curso_titulo: Em andamento
   curso:
